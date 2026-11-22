@@ -1,53 +1,54 @@
 {
  "schemat": 1,
- "wersja": "9a7d9488d601b55c",
- "wygenerowano": "2026-11-21T20:49:22+00:00",
- "liczba": 423,
+ "wersja": "1656a2a3bb264008",
+ "wygenerowano": "2026-11-22T02:16:03+00:00",
+ "liczba": 421,
  "zrodla": {
   "polregio": {
    "ok": true,
-   "liczba": 100,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "liczba": 98,
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "koleje_mazowieckie": {
    "ok": true,
    "liczba": 140,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "koleje_wielkopolskie": {
    "ok": true,
    "liczba": 19,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "koleje_slaskie": {
    "ok": true,
    "liczba": 50,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "koleje_dolnoslaskie": {
    "ok": true,
    "liczba": 11,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "lka": {
    "ok": true,
    "liczba": 3,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "koleje_malopolskie": {
    "ok": true,
    "liczba": 5,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "skm": {
-   "ok": true,
+   "ok": false,
+   "blad": "ConnectTimeout: HTTPSConnectionPool(host='www.skm.pkp.pl', port=443): Max retries exceeded with url: /dla-pasazera/taryfy-i-przepisy/wykaz-kas-i-automatow (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.skm.pkp.pl', port=443) at 0x7f67c27073b0>, 'Connection to www.skm.pkp.pl timed out. (co",
    "liczba": 12,
    "pobrano": "2026-11-15T01:57:03+00:00"
   },
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-11-21T20:49:22+00:00"
+   "pobrano": "2026-11-22T02:16:03+00:00"
   }
  },
  "swieta": [
@@ -10409,26 +10410,6 @@
    "tryb": "auto"
   },
   {
-   "id": "polregio:bierutow",
-   "przewoznik_id": "polregio",
-   "przewoznik": "POLREGIO",
-   "typ": "nieczynna",
-   "nazwa": "Bierutów",
-   "miejscowosc": "Bierutów",
-   "adres": "ul. Dworcowa 1,, 6-420 Bierutów",
-   "dni": {
-    "pn_pt": "nieczynna",
-    "sob": "nieczynna",
-    "nd_sw": "nieczynna"
-   },
-   "wyjatki": [],
-   "uwagi": [],
-   "pewne": true,
-   "surowe": "Pn-Pt: nieczynne\nSob: nieczynne\nNd i św.: nieczynne",
-   "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/bierutow-1/",
-   "tryb": "auto"
-  },
-  {
    "id": "polregio:bochnia",
    "przewoznik_id": "polregio",
    "przewoznik": "POLREGIO",
@@ -10771,13 +10752,9 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "Dnia 17 lipca 2026 r. kasa nieczynna",
-    "Dnia 22.08.2026 r. kasa nieczynna",
-    "dnia 5 kwietnia 2026 r.\nkasa nieczynna\nDnia 23.08.2026 r. kasa nieczynna"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 10:00 - 17:30\nUwaga:\nDnia 17 lipca 2026 r. kasa nieczynna\nSob: 10:00 - 17:30\nUWAGA:\nDnia 22.08.2026 r. kasa nieczynna\nNd i św.: 10:00 - 17:30\nUWAGA:\ndnia 5 kwietnia 2026 r.\nkasa nieczynna\nDnia 23.08.2026 r. kasa nieczynna",
+   "surowe": "Pn-Pt: 10:00 - 17:30\nSob: 10:00 - 17:30\nNd i św.: 10:00 - 17:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/elk/",
    "tryb": "auto"
   },
@@ -11312,7 +11289,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:25- 14:55\nprzerwa 11:45 - 12:00\nSob: Nieczynna\nNd i św.: Nieczynna",
+   "surowe": "Pn-Pt: 7:25- 14:55\nprzerwa 11:45 - 12:00\nKASA NIECZYNNA\n24.11.2026r. - 26.11.2026r.\nSob: Nieczynna\nNd i św.: Nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/kluczbork/",
    "tryb": "auto"
   },
@@ -12023,26 +12000,6 @@
    "tryb": "auto"
   },
   {
-   "id": "polregio:olawa",
-   "przewoznik_id": "polregio",
-   "przewoznik": "POLREGIO",
-   "typ": "nieczynna",
-   "nazwa": "Oława",
-   "miejscowosc": "Oława",
-   "adres": "ul. Kolejowa 2, 55-200 Oława",
-   "dni": {
-    "pn_pt": "nieczynna",
-    "sob": "nieczynna",
-    "nd_sw": "nieczynna"
-   },
-   "wyjatki": [],
-   "uwagi": [],
-   "pewne": true,
-   "surowe": "Pn-Pt: Nieczynne\nSob: Nieczynne\nNd i św.: Nieczynne",
-   "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/olawa/",
-   "tryb": "auto"
-  },
-  {
    "id": "polregio:olesnica",
    "przewoznik_id": "polregio",
    "przewoznik": "POLREGIO",
@@ -12053,34 +12010,37 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "05:00-10:30",
-      "11:20-13:25",
-      "13:45-15:20",
-      "15:45-17:00"
+      "05:00-17:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "10:30-11:20",
+      "13:25-13:45",
+      "15:20-15:45"
+     ]
     },
     "sob": {
      "godziny": [
-      "06:00-10:30",
-      "11:20-13:25",
-      "13:45-16:00"
+      "06:00-16:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "10:30-11:20",
+      "13:25-13:45"
+     ]
     },
     "nd_sw": {
      "godziny": [
-      "06:00-10:30",
-      "11:20-13:25",
-      "13:45-16:00"
+      "06:00-16:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "10:30-11:20",
+      "13:25-13:45"
+     ]
     }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 10:30\n11:20 - 13:25\n13:45 - 15:20\n15:45 - 17:00\nSob: 06:00 - 10:30\n11:20 - 13:25\n13:45 - 16:00\nNd i św.: 06:00 - 10:30\n11:20 - 13:25\n13:45 - 16:00",
+   "surowe": "Pn-Pt: 05:00 - 17:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45\n15:20 - 15:45\nSob: 06:00 - 16:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45\nNd i św.: 06:00\n- 16:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/olesnica/",
    "tryb": "auto"
   },
@@ -12537,11 +12497,9 @@
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [
-    "w dniu 1.10.2026 r. - kasa nieczynna."
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:40 - 13:15\nw dniu 1.10.2026 r. - kasa nieczynna.\nSob: nieczynne\nNd i św.: nieczynne",
+   "surowe": "Pn-Pt: 5:40 - 13:15\nSob: nieczynne\nNd i św.: nieczynne",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/przeworsk/",
    "tryb": "auto"
   },
@@ -12753,7 +12711,6 @@
     },
     "sob": {
      "godziny": [
-      "06:30-15:00",
       "06:30-18:00"
      ],
      "przerwy": []
@@ -12766,11 +12723,9 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "W dniu 04.04.2026 - kasa czynna"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:30 - 18:00\nSob: 6:30 - 18:00\nW dniu 04.04.2026 - kasa czynna 6:30 - 15:00\nNd i św.: 6:30 - 18:00",
+   "surowe": "Pn-Pt: 6:30 - 18:00\nSob: 6:30 - 18:00\nNd i św.: 6:30 - 18:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/rzeszow-glowny-kasa-agencyjna/",
    "tryb": "auto"
   },
