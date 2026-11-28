@@ -1,7 +1,7 @@
 {
  "schemat": 1,
- "wersja": "1656a2a3bb264008",
- "wygenerowano": "2026-11-22T02:16:03+00:00",
+ "wersja": "bde4f6c88a672fe8",
+ "wygenerowano": "2026-11-28T20:48:06+00:00",
  "liczba": 421,
  "zrodla": {
   "polregio": {
@@ -48,7 +48,7 @@
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-28T20:48:06+00:00"
   }
  },
  "swieta": [
@@ -6728,7 +6728,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:bialystok",
@@ -6767,7 +6767,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:bielsko-biala-glowna",
@@ -6808,7 +6808,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:bochnia",
@@ -6856,7 +6856,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:bydgoszcz-glowna",
@@ -6895,7 +6895,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:czestochowa",
@@ -6934,7 +6934,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:czestochowa-stradom",
@@ -6981,7 +6981,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:debica",
@@ -7032,7 +7032,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:dzialdowo",
@@ -7080,7 +7080,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:elblag",
@@ -7128,7 +7128,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:etravel-services-sp-z-o-o",
@@ -7159,7 +7159,7 @@
    "operator": "Biuro podróży",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-glowny",
@@ -7198,7 +7198,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-glowny-centrum-obslugi-klienta",
@@ -7237,7 +7237,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-oliwa",
@@ -7285,7 +7285,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-wrzeszcz",
@@ -7333,7 +7333,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gdynia-glowna",
@@ -7372,7 +7372,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:gliwice",
@@ -7403,15 +7403,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "27 i 29.11.2026 r. przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40\n30.11.2026 - czynna jedna kasa; przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40"
+   ],
    "pewne": true,
-   "surowe": "06:10-21:40",
+   "surowe": "06:10-21:40\nUwaga,\n27 i 29.11.2026 r. przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40\n30.11.2026 - czynna jedna kasa; przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:glogow",
@@ -7461,7 +7463,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:ilawa",
@@ -7509,7 +7511,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:jaroslaw",
@@ -7559,7 +7561,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:jelenia-gora",
@@ -7610,7 +7612,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:katowice",
@@ -7655,7 +7657,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:katowice-centrum-obslugi-klienta",
@@ -7694,7 +7696,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:kielce",
@@ -7735,7 +7737,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:kolobrzeg",
@@ -7780,7 +7782,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:konin",
@@ -7828,7 +7830,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:krakow-glowny",
@@ -7867,7 +7869,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:krakow-glowny-centrum-obslugi-klienta",
@@ -7908,7 +7910,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:krakow-plaszow",
@@ -7956,7 +7958,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:kutno",
@@ -8001,7 +8003,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lancut",
@@ -8032,17 +8034,15 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "20-22.11.2026 r. czynne 07:15-15:45"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "05:00-20:00\nUwaga,\n20-22.11.2026 r. czynne 07:15-15:45",
+   "surowe": "05:00-20:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lebork",
@@ -8087,7 +8087,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:legnica",
@@ -8141,7 +8141,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:leszno",
@@ -8189,7 +8189,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lodz-fabryczna",
@@ -8228,7 +8228,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lodz-widzew",
@@ -8267,7 +8267,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lowicz",
@@ -8318,7 +8318,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:lublin-glowny",
@@ -8357,7 +8357,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:malbork",
@@ -8398,7 +8398,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:olsztyn",
@@ -8437,7 +8437,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:opole-glowne",
@@ -8476,7 +8476,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:piotrkow-trybunalski",
@@ -8530,7 +8530,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:poznan-glowny",
@@ -8569,7 +8569,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:poznan-glowny-dworzec-zachodni",
@@ -8601,7 +8601,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:przemysl",
@@ -8652,7 +8652,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:pulawy-miasto",
@@ -8697,7 +8697,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:radom",
@@ -8738,16 +8738,16 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "30.11.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15"
+    "26.11.2026 r. nieczynne\n28.11.2026 r. czynne 07:30-15:00 przerwy: 10:00-10:15, 14:00-14:15\n30.11.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15"
    ],
    "pewne": true,
-   "surowe": "pn-sb 07:30-19:00\nnd 09:10-18:40\nprzerwy codziennie: 11:15-11:30, 16:00-16:15\nUwaga,\n30.11.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15",
+   "surowe": "pn-sb 07:30-19:00\nnd 09:10-18:40\nprzerwy codziennie: 11:15-11:30, 16:00-16:15\nUwaga,\n26.11.2026 r. nieczynne\n28.11.2026 r. czynne 07:30-15:00 przerwy: 10:00-10:15, 14:00-14:15\n30.11.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:rybnik",
@@ -8795,7 +8795,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:rzeszow",
@@ -8832,17 +8832,15 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "22.11.2026 r. czynne 05:50-20:00"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "05:50-21:20 przerwa: 19:10-19:25\nUwaga,\n22.11.2026 r. czynne 05:50-20:00",
+   "surowe": "05:50-21:20 przerwa: 19:10-19:25",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:skarzysko-kamienna",
@@ -8881,7 +8879,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:skierniewice",
@@ -8920,7 +8918,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:sopot",
@@ -8968,7 +8966,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:sosnowiec",
@@ -9016,7 +9014,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:swiebodzin",
@@ -9053,7 +9051,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:szczecin-glowny",
@@ -9092,7 +9090,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:szklarska-poreba-gorna",
@@ -9140,7 +9138,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tarnow",
@@ -9179,7 +9177,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tczew",
@@ -9218,7 +9216,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:terespol",
@@ -9265,7 +9263,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:torun-glowny",
@@ -9304,7 +9302,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tychy",
@@ -9350,7 +9348,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-kontener-szczecin-dabie",
@@ -9398,7 +9396,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-w-przejsciu-podziemnym",
@@ -9446,7 +9444,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-znajduje-sie-w-sasiadujacym-z-obecnym-dworcem-biurowcu-wejscie-od-strony-ul-m-konopnickiej",
@@ -9494,7 +9492,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:ustka",
@@ -9541,7 +9539,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:walbrzych-miasto",
@@ -9592,7 +9590,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-centralna",
@@ -9631,7 +9629,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-centralna-centrum-obslugi-klienta",
@@ -9670,7 +9668,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-wschodnia",
@@ -9715,7 +9713,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia",
@@ -9760,7 +9758,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia-2",
@@ -9807,7 +9805,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia-centrum-obslugi-klienta",
@@ -9838,7 +9836,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:why-not-travel",
@@ -9867,7 +9865,7 @@
    "operator": "Biuro podróży",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:wloclawek",
@@ -9909,7 +9907,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:wloszczowa-polnoc",
@@ -9957,7 +9955,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:wolow",
@@ -10003,7 +10001,7 @@
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:wroclaw-glowny",
@@ -10042,7 +10040,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:wroclaw-glowny-centrum-obslugi-klienta",
@@ -10081,7 +10079,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:zabrze",
@@ -10121,15 +10119,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 28.11.2026 i 30.11.2026 będzie czynna jedna kasa\n07:10 - 18:40\nprzerwy: 10:30 - 10:45; 15:20 - 15:35"
+   ],
    "pewne": true,
-   "surowe": "07:10-18:45\nprzerwy: 10:30-11:00,15:20-15:50",
+   "surowe": "07:10-18:45\nprzerwy: 10:30-11:00,15:20-15:50\nuwaga\n:w dniach 28.11.2026 i 30.11.2026 będzie czynna jedna kasa\n07:10 - 18:40\nprzerwy: 10:30 - 10:45; 15:20 - 15:35",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:zakopane",
@@ -10174,7 +10174,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:zawiercie",
@@ -10222,7 +10222,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:zebrzydowice",
@@ -10255,7 +10255,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "pkp_intercity:zielona-gora",
@@ -10306,7 +10306,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-11-21T20:48:56+00:00"
+   "pobrano": "2026-11-28T20:47:43+00:00"
   },
   {
    "id": "polregio:biala-podlaska",
