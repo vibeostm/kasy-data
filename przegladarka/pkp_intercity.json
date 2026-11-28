@@ -1,6 +1,6 @@
 {
  "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
- "pobrano": "2026-11-21T20:48:56+00:00",
+ "pobrano": "2026-11-28T20:47:43+00:00",
  "miasta": 103,
  "wiersze": [
   {
@@ -226,7 +226,10 @@
     "44-100 Gliwice, Bohaterów Getta Warszawskiego 12"
    ],
    "g": [
-    "06:10-21:40"
+    "06:10-21:40",
+    "Uwaga,",
+    "27 i 29.11.2026 r. przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40",
+    "30.11.2026 - czynna jedna kasa; przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40"
    ],
    "k": "Tak",
    "i": "Tak",
@@ -500,9 +503,7 @@
     "37-100 Łańcut, ul. Kolejowa 2"
    ],
    "g": [
-    "05:00-20:00",
-    "Uwaga,",
-    "20-22.11.2026 r. czynne 07:15-15:45"
+    "05:00-20:00"
    ],
    "k": "Tak",
    "i": "Tak",
@@ -673,6 +674,8 @@
     "nd 09:10-18:40",
     "przerwy codziennie: 11:15-11:30, 16:00-16:15",
     "Uwaga,",
+    "26.11.2026 r. nieczynne",
+    "28.11.2026 r. czynne 07:30-15:00 przerwy: 10:00-10:15, 14:00-14:15",
     "30.11.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15"
    ],
    "k": "Tak",
@@ -700,9 +703,7 @@
     "35-005 Rzeszów, Plac Dworcowy 1"
    ],
    "g": [
-    "05:50-21:20 przerwa: 19:10-19:25",
-    "Uwaga,",
-    "22.11.2026 r. czynne 05:50-20:00"
+    "05:50-21:20 przerwa: 19:10-19:25"
    ],
    "k": "Tak",
    "i": "Tak",
@@ -1131,7 +1132,11 @@
    ],
    "g": [
     "07:10-18:45",
-    "przerwy: 10:30-11:00,15:20-15:50"
+    "przerwy: 10:30-11:00,15:20-15:50",
+    "uwaga",
+    ":w dniach 28.11.2026 i 30.11.2026 będzie czynna jedna kasa",
+    "07:10 - 18:40",
+    "przerwy: 10:30 - 10:45; 15:20 - 15:35"
    ],
    "k": "Tak",
    "i": "Tak",
