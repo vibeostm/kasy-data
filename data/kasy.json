@@ -1,54 +1,54 @@
 {
  "schemat": 1,
- "wersja": "bde4f6c88a672fe8",
- "wygenerowano": "2026-11-28T20:48:06+00:00",
+ "wersja": "44529b7594a6cfd7",
+ "wygenerowano": "2026-11-29T03:03:37+00:00",
  "liczba": 421,
  "zrodla": {
   "polregio": {
    "ok": true,
    "liczba": 98,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "koleje_mazowieckie": {
    "ok": true,
    "liczba": 140,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "koleje_wielkopolskie": {
    "ok": true,
    "liczba": 19,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "koleje_slaskie": {
    "ok": true,
    "liczba": 50,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "koleje_dolnoslaskie": {
-   "ok": true,
+   "ok": false,
+   "blad": "RuntimeError: 0 kas – możliwa zmiana strony",
    "liczba": 11,
    "pobrano": "2026-11-22T02:16:03+00:00"
   },
   "lka": {
    "ok": true,
    "liczba": 3,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "koleje_malopolskie": {
    "ok": true,
    "liczba": 5,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "skm": {
-   "ok": false,
-   "blad": "ConnectTimeout: HTTPSConnectionPool(host='www.skm.pkp.pl', port=443): Max retries exceeded with url: /dla-pasazera/taryfy-i-przepisy/wykaz-kas-i-automatow (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.skm.pkp.pl', port=443) at 0x7f67c27073b0>, 'Connection to www.skm.pkp.pl timed out. (co",
+   "ok": true,
    "liczba": 12,
-   "pobrano": "2026-11-15T01:57:03+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   },
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-11-28T20:48:06+00:00"
+   "pobrano": "2026-11-29T03:03:37+00:00"
   }
  },
  "swieta": [
@@ -862,12 +862,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-16:50"
+     ],
+     "przerwy": [
+      "09:25-09:45",
+      "14:10-14:25"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 16:50\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n09:25 - 09:45\n14:10 - 14:25",
+   "surowe": "pon-pt 06:00 - 16:50\nsob Nieczynna\nniedz i św. 06:00 - 16:50\nPrzerwy\n09:25 - 09:45\n14:10 - 14:25",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/blonie",
    "tryb": "auto"
   },
@@ -910,12 +918,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:50-16:40"
+     ],
+     "przerwy": [
+      "09:25-09:40",
+      "13:00-13:15"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:50 - 16:40\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n09:25 - 09:40\n13:00 - 13:15",
+   "surowe": "pon-pt 06:50 - 16:40\nsob Nieczynna\nniedz i św. 06:50 - 16:40\nPrzerwy\n09:25 - 09:40\n13:00 - 13:15",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/brwinow",
    "tryb": "auto"
   },
@@ -935,12 +951,17 @@
      "przerwy": []
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:00-14:00"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:00 - 14:00\nsob Nieczynna\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 05:00 - 14:00\nsob Nieczynna\nniedz i św. 05:00 - 14:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/ceglow",
    "tryb": "auto"
   },
@@ -1040,12 +1061,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:30-16:00"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:30 - 16:00\nsob 05:30 - 14:15\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:30 - 16:00\nsob 05:30 - 14:15\nniedz i św. 04:30 - 16:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/chynow",
    "tryb": "auto"
   },
@@ -1306,12 +1332,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:45-16:50"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:45 - 16:50\nsob 04:45 - 16:50\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:45 - 16:50\nsob 04:45 - 16:50\nniedz i św. 04:45 - 16:50",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/gasocin",
    "tryb": "auto"
   },
@@ -1477,12 +1508,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:40-14:50"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:40 - 14:50\nsob 05:40 - 14:50\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 05:40 - 14:50\nsob 05:40 - 14:50\nniedz i św. 05:40 - 14:50",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/halinow",
    "tryb": "auto"
   },
@@ -1505,12 +1541,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-15:30"
+     ],
+     "przerwy": [
+      "09:00-09:20",
+      "13:00-13:20"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 15:30\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n09:00 - 09:20\n13:00 - 13:20",
+   "surowe": "pon-pt 06:00 - 15:30\nsob Nieczynna\nniedz i św. 06:00 - 15:30\nPrzerwy\n09:00 - 09:20\n13:00 - 13:20",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/jaktorow",
    "tryb": "auto"
   },
@@ -1532,12 +1576,19 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:35-14:40"
+     ],
+     "przerwy": [
+      "11:35-11:50"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:35 - 14:40\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwa\n11:35 - 11:50",
+   "surowe": "pon-pt 05:35 - 14:40\nsob Nieczynna\nniedz i św. 05:35 - 14:40\nPrzerwa\n11:35 - 11:50",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/jasienica-mazowiecka",
    "tryb": "auto"
   },
@@ -1599,12 +1650,19 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:45-15:40"
+     ],
+     "przerwy": [
+      "10:45-11:00"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:45 - 15:40\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwa\n10:45 - 11:00",
+   "surowe": "pon-pt 05:45 - 15:40\nsob Nieczynna\nniedz i św. 05:45 - 15:40\nPrzerwa\n10:45 - 11:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/klembow",
    "tryb": "auto"
   },
@@ -1689,12 +1747,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:00-15:00"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:00 - 15:00\nsob 06:00 - 12:00\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 05:00 - 15:00\nsob 06:00 - 12:00\nniedz i św. 05:00 - 15:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/kotun",
    "tryb": "auto"
   },
@@ -1719,12 +1782,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:30-14:45"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:30 - 14:45\nsob 05:00 - 14:45\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:30 - 14:45\nsob 05:00 - 14:45\nniedz i św. 04:30 - 14:45",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/kruszyna",
    "tryb": "auto"
   },
@@ -2035,12 +2103,19 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-15:30"
+     ],
+     "przerwy": [
+      "10:40-11:00"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 15:30\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwa\n10:40 - 11:00",
+   "surowe": "pon-pt 06:00 - 15:30\nsob Nieczynna\nniedz i św. 06:00 - 15:30\nPrzerwa\n10:40 - 11:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/miedzyborow",
    "tryb": "auto"
   },
@@ -2073,12 +2148,21 @@
       "13:20-13:35"
      ]
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:40-16:40"
+     ],
+     "przerwy": [
+      "10:30-10:45",
+      "11:10-11:25",
+      "13:20-13:35"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:40 - 16:40\nsob 07:10 - 14:50\nniedz i św. Nieczynna\nPrzerwy\n10:30 - 10:45\n11:10 - 11:25\n13:20 - 13:35",
+   "surowe": "pon-pt 06:40 - 16:40\nsob 07:10 - 14:50\nniedz i św. 06:40 - 16:40\nPrzerwy\n10:30 - 10:45\n11:10 - 11:25\n13:20 - 13:35",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/milanowek",
    "tryb": "auto"
   },
@@ -2280,12 +2364,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-14:45"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 14:45\nsob 06:45 - 14:15\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 06:00 - 14:45\nsob 06:45 - 14:15\nniedz i św. 06:00 - 14:45",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/mrozy",
    "tryb": "auto"
   },
@@ -2420,12 +2509,20 @@
       "14:25-14:35"
      ]
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:20-17:30"
+     ],
+     "przerwy": [
+      "09:45-10:00",
+      "14:25-14:35"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:20 - 17:30\nsob 05:30 - 15:45\nniedz i św. Nieczynna\nPrzerwy\n09:45 - 10:00\n14:25 - 14:35",
+   "surowe": "pon-pt 05:20 - 17:30\nsob 05:30 - 15:45\nniedz i św. 05:20 - 17:30\nPrzerwy\n09:45 - 10:00\n14:25 - 14:35",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/nowy-dwor-mazowiecki",
    "tryb": "auto"
   },
@@ -2583,12 +2680,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-17:00"
+     ],
+     "przerwy": [
+      "08:35-08:50",
+      "13:35-13:50"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 17:00\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n08:35 - 08:50\n13:35 - 13:50",
+   "surowe": "pon-pt 06:00 - 17:00\nsob Nieczynna\nniedz i św. 06:00 - 17:00\nPrzerwy\n08:35 - 08:50\n13:35 - 13:50",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/piaseczno",
    "tryb": "auto"
   },
@@ -2792,12 +2897,20 @@
       "13:25-13:45"
      ]
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:45-16:30"
+     ],
+     "przerwy": [
+      "09:50-10:10",
+      "13:25-13:45"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:45 - 16:30\nsob 06:45 - 15:00\nniedz i św. Nieczynna\nPrzerwy\n09:50 - 10:10\n13:25 - 13:45",
+   "surowe": "pon-pt 06:45 - 16:30\nsob 06:45 - 15:00\nniedz i św. 06:45 - 16:30\nPrzerwy\n09:50 - 10:10\n13:25 - 13:45",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/pruszkow",
    "tryb": "auto"
   },
@@ -2900,12 +3013,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:35-16:15"
+     ],
+     "przerwy": [
+      "08:35-08:55",
+      "13:35-13:55"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:35 - 16:15\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n08:35 - 08:55\n13:35 - 13:55",
+   "surowe": "pon-pt 05:35 - 16:15\nsob Nieczynna\nniedz i św. 05:35 - 16:15\nPrzerwy\n08:35 - 08:55\n13:35 - 13:55",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/radziwillow-mazowiecki",
    "tryb": "auto"
   },
@@ -3011,12 +3132,17 @@
      "przerwy": []
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:20-13:30"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:20 - 13:30\nsob Nieczynna\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:20 - 13:30\nsob Nieczynna\nniedz i św. 04:20 - 13:30",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/siedlce-zachodnie",
    "tryb": "auto"
   },
@@ -3121,12 +3247,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:45-15:45"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:45 - 15:45\nsob 04:45 - 15:45\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:45 - 15:45\nsob 04:45 - 15:45\nniedz i św. 04:45 - 15:45",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/sobolew",
    "tryb": "auto"
   },
@@ -3332,12 +3463,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:20-16:00"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:20 - 16:00\nsob 05:30 - 14:15\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 04:20 - 16:00\nsob 05:30 - 14:15\nniedz i św. 04:20 - 16:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/sulkowice",
    "tryb": "auto"
   },
@@ -3362,12 +3498,17 @@
      ],
      "przerwy": []
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:00-16:00"
+     ],
+     "przerwy": []
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:00 - 16:00\nsob 05:00 - 16:00\nniedz i św. Nieczynna",
+   "surowe": "pon-pt 05:00 - 16:00\nsob 05:00 - 16:00\nniedz i św. 05:00 - 16:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/swiercze",
    "tryb": "auto"
   },
@@ -3430,12 +3571,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "05:50-16:45"
+     ],
+     "przerwy": [
+      "10:40-11:00",
+      "13:40-14:00"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 05:50 - 16:45\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n10:40 - 11:00\n13:40 - 14:00",
+   "surowe": "pon-pt 05:50 - 16:45\nsob Nieczynna\nniedz i św. 05:50 - 16:45\nPrzerwy\n10:40 - 11:00\n13:40 - 14:00",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/teresin-niepokalanow",
    "tryb": "auto"
   },
@@ -3559,12 +3708,20 @@
      ]
     },
     "sob": "nieczynna",
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "04:30-16:00"
+     ],
+     "przerwy": [
+      "08:05-08:25",
+      "13:10-13:30"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 04:30 - 16:00\nsob Nieczynna\nniedz i św. Nieczynna\nPrzerwy\n08:05 - 08:25\n13:10 - 13:30",
+   "surowe": "pon-pt 04:30 - 16:00\nsob Nieczynna\nniedz i św. 04:30 - 16:00\nPrzerwy\n08:05 - 08:25\n13:10 - 13:30",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/warka",
    "tryb": "auto"
   },
@@ -4181,12 +4338,20 @@
       "15:25-15:40"
      ]
     },
-    "nd_sw": "nieczynna"
+    "nd_sw": {
+     "godziny": [
+      "06:00-17:40"
+     ],
+     "przerwy": [
+      "10:10-10:25",
+      "15:25-15:40"
+     ]
+    }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "pon-pt 06:00 - 17:40\nsob 06:00 - 16:45\nniedz i św. Nieczynna\nPrzerwy\n10:10 - 10:25\n15:25 - 15:40",
+   "surowe": "pon-pt 06:00 - 17:40\nsob 06:00 - 16:45\nniedz i św. 06:00 - 17:40\nPrzerwy\n10:10 - 10:25\n15:25 - 15:40",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/wolomin",
    "tryb": "auto"
   },
@@ -6670,7 +6835,7 @@
     ". obsługa klientów będzie prowadzona w pomieszczeniu tymczasowym nr 13 na terenie dworca.",
     "Jednocześnie informujemy,",
     "że 14 listopada 2026 r. kasa będzie nieczynna z powodu przeniesienia do tymczasowej lokalizacji.",
-    "„Łódzka Kolej Aglomeracyjna” sp. z o.o. informuje, że w dniach 19-20 listopada 2026 r. kasa agencyjna na dworcu w Pabianicach będzie czynna w godzinach 06:00-14:00.",
+    "„Łódzka Kolej Aglomeracyjna” sp. z o.o. informuje, że w dniach 23 i 28 - 31.12.2026 r. kasa agencyjna na dworcu w Pabianicach będzie czynna w godzinach 6.00 - 14.00.",
     "budynek dworca Pabianice (kasa agencyjna)",
     "(dwie pierwsze każdego miesiąca)"
    ],
@@ -10321,25 +10486,34 @@
      "godziny": [
       "05:30-20:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "11:00-11:40",
+      "15:45-16:00"
+     ]
     },
     "sob": {
      "godziny": [
       "05:30-20:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "11:00-11:40",
+      "15:45-16:00"
+     ]
     },
     "nd_sw": {
      "godziny": [
       "05:30-20:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "11:00-11:40",
+      "15:45-16:00"
+     ]
     }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:30 - 20:00\nSob: 5:30 - 20:00\nNd i św.: 5:30 - 20:00",
+   "surowe": "Pn-Pt: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\nSob: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\nNd i św.: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/biala-podlaska/",
    "tryb": "auto"
   },
@@ -11940,7 +12114,7 @@
     },
     "sob": {
      "godziny": [
-      "08:00-16:00"
+      "08:00-17:00"
      ],
      "przerwy": [
       "11:00-11:15",
@@ -11949,7 +12123,7 @@
     },
     "nd_sw": {
      "godziny": [
-      "08:00-16:00"
+      "08:00-17:00"
      ],
      "przerwy": [
       "11:00-11:15",
@@ -11958,9 +12132,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 31.12.2026 kasa czynna:\n6:00 - 14:00",
+    "W dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 18:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15\nSob: 8:00 - 16:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15\nNd i św.: 8:00 - 16:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15",
+   "surowe": "Pn-Pt: 6:00 - 18:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15\nUWAGA!\nW dniu 31.12.2026 kasa czynna:\n6:00 - 14:00\nSob: 8:00 - 17:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15\nNd i św.: 8:00 - 17:00\nprzerwa:\n11:00 - 11:15\n13:30 - 14:15\nUWAGA!\nW dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/nowy-sacz/",
    "tryb": "auto"
   },
@@ -13191,39 +13368,42 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:15-20:15"
+      "06:00-21:00"
      ],
      "przerwy": [
       "09:00-09:20",
-      "12:50-13:30",
-      "16:25-16:45"
+      "13:10-13:50",
+      "16:30-16:50"
      ]
     },
     "sob": {
      "godziny": [
-      "06:15-20:15"
+      "06:00-21:00"
      ],
      "przerwy": [
       "09:00-09:20",
-      "12:50-13:30",
-      "16:25-16:45"
+      "13:10-13:50",
+      "16:30-16:50"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "06:15-20:15"
+      "06:00-21:00"
      ],
      "przerwy": [
       "09:00-09:20",
-      "12:50-13:30",
-      "16:25-16:45"
+      "13:10-13:50",
+      "16:30-16:50"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 31.12.2026 kasa czynna:\n6:00 - 17:00",
+    "W dniu 24.12.2026 kasa czynna:\n6:00 - 13:00\nW dniu 25.12.2026\nkasa nieczynna\nW dniu 26.12.2026 kasa czynna:\n14:00 - 20:00\nW dniu 27.12.2026 kasa czynna:\n6:00 - 20:00"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:15 - 20:15\nprzerwa:\n9:00 - 9:20\n12:50 - 13:30\n16:25 - 16:45\nSob: 6:15 - 20:15\nprzerwa:\n9:00 - 9:20\n12:50 - 13:30\n16:25 - 16:45\nNd i św.: 6:15 - 20:15\nprzerwa:\n9:00 - 9:20\n12:50 - 13:30\n16:25 - 16:45",
+   "surowe": "Pn-Pt: 6:00 - 21:00\nprzerwa:\n9:00 - 9:20\n13:10 - 13:50\n16:30 - 16:50\nUWAGA!\nW dniu 31.12.2026 kasa czynna:\n6:00 - 17:00\nSob: 6:00 - 21:00\nprzerwa:\n9:00 - 9:20\n13:10 - 13:50\n16:30 - 16:50\nNd i św.: 6:00 - 21:00\nprzerwa:\n9:00 - 9:20\n13:10 - 13:50\n16:30 - 16:50\nUWAGA!\nW dniu 24.12.2026 kasa czynna:\n6:00 - 13:00\nW dniu 25.12.2026\nkasa nieczynna\nW dniu 26.12.2026 kasa czynna:\n14:00 - 20:00\nW dniu 27.12.2026 kasa czynna:\n6:00 - 20:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/tarnow/",
    "tryb": "auto"
   },
