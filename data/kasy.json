@@ -1,54 +1,53 @@
 {
  "schemat": 1,
- "wersja": "bb707c5db01aa4be",
- "wygenerowano": "2026-12-05T20:48:13+00:00",
+ "wersja": "de7c5987340d3722",
+ "wygenerowano": "2026-12-06T03:16:32+00:00",
  "liczba": 421,
  "zrodla": {
   "polregio": {
    "ok": true,
    "liczba": 98,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "koleje_mazowieckie": {
    "ok": true,
    "liczba": 140,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "koleje_wielkopolskie": {
    "ok": true,
    "liczba": 19,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "koleje_slaskie": {
    "ok": true,
    "liczba": 50,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "koleje_dolnoslaskie": {
-   "ok": false,
-   "blad": "RuntimeError: 0 kas – możliwa zmiana strony",
+   "ok": true,
    "liczba": 11,
-   "pobrano": "2026-11-22T02:16:03+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "lka": {
    "ok": true,
    "liczba": 3,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "koleje_malopolskie": {
    "ok": true,
    "liczba": 5,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "skm": {
    "ok": true,
    "liczba": 12,
-   "pobrano": "2026-11-29T03:03:37+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   },
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-12-05T20:48:13+00:00"
+   "pobrano": "2026-12-06T03:16:32+00:00"
   }
  },
  "swieta": [
@@ -10450,7 +10449,8 @@
      ],
      "przerwy": [
       "11:00-11:40",
-      "15:45-16:00"
+      "15:45-16:00",
+      "19:00-19:15"
      ]
     },
     "sob": {
@@ -10459,7 +10459,8 @@
      ],
      "przerwy": [
       "11:00-11:40",
-      "15:45-16:00"
+      "15:45-16:00",
+      "19:00-19:15"
      ]
     },
     "nd_sw": {
@@ -10468,14 +10469,15 @@
      ],
      "przerwy": [
       "11:00-11:40",
-      "15:45-16:00"
+      "15:45-16:00",
+      "19:00-19:15"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\nSob: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\nNd i św.: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00",
+   "surowe": "Pn-Pt: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\n19:00 - 19:15\nSob: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\n19:00 - 19:15\nNd i św.: 5:30 - 20:00\nPrzerwa:\n11:00 - 11:40\n15:45 - 16:00\n19:00 - 19:15",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/biala-podlaska/",
    "tryb": "auto"
   },
@@ -10578,17 +10580,16 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:10-17:40"
+      "06:30-16:00"
      ],
      "przerwy": [
-      "06:30-16:00",
       "09:00-09:15",
       "13:25-13:40"
      ]
     },
     "sob": {
      "godziny": [
-      "06:10-17:40"
+      "06:30-16:00"
      ],
      "przerwy": [
       "09:00-09:15",
@@ -10606,11 +10607,9 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    ",\nod dnia 01.11.2026r."
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:10-17:40\nprzerwa 9:00 - 9:15, 13:25-13:40\nod dnia 01.11.2026r.\n6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40\nSob: 6:10-17:40\nprzerwa 9:00 - 9:15, 13:25-13:40\nNd i św.: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40",
+   "surowe": "Pn-Pt: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40\nSob: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40\nNd i św.: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/brzeg/",
    "tryb": "auto"
   },
@@ -10690,6 +10689,8 @@
       "05:10-17:10"
      ],
      "przerwy": [
+      "05:10-17:40",
+      "05:10-18:10",
       "08:20-08:40",
       "11:35-12:20"
      ]
@@ -10708,7 +10709,6 @@
       "06:30-13:00"
      ],
      "przerwy": [
-      "06:30-10:00",
       "08:20-08:40",
       "11:35-12:20"
      ]
@@ -10716,10 +10716,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "W dniu 01.11.2026 kasa czynna"
+    "W dniach 01, 02, 03, 08, 09, 10.12.2026 r. kasa czynna , w dniu 11.12.2026 r. czynna .",
+    "w dniu 25.12.2026 r. kasa nieczynna"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:10- 17:10\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nSob: 06:30 - 13:00\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nNd i św.: 06:30 - 13:00\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nW dniu 01.11.2026 kasa czynna 06:30 - 10:00",
+   "surowe": "Pn-Pt: 05:10- 17:10\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nW dniach 01, 02, 03, 08, 09, 10.12.2026 r. kasa czynna 05:10 – 18:10, w dniu 11.12.2026 r. czynna 05:10 – 17:40.\nSob: 06:30 - 13:00\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nNd i św.: 06:30 - 13:00\nprzerwy:\n08:20 - 08:40\n11:35 - 12:20\nw dniu 25.12.2026 r. kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/chocicza/",
    "tryb": "auto"
   },
@@ -10807,21 +10808,27 @@
       "06:00-17:00"
      ],
      "przerwy": [
+      "05:30-17:00",
+      "06:00-14:30",
       "13:25-14:05"
      ]
     },
     "sob": {
      "godziny": [
-      "06:00-13:00"
+      "06:00-13:00",
+      "06:00-16:30"
      ],
      "przerwy": []
     },
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 14-18.12.2026 r. czynna , w dniu 31.12.2026 r. czynna",
+    "w dniach 12 i 19.12.2026 r. kasa czynna , w dniu 02.01.2027 r. kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 06:00 - 17:00\nprzerwa: 13:25 - 14:05\nSob: 06:00 - 13:00\nNd i św.: Nieczynne",
+   "surowe": "Pn-Pt: 06:00 - 17:00\nprzerwa: 13:25 - 14:05\nw dniach 14-18.12.2026 r. czynna 05:30 – 17:00, w dniu 31.12.2026 r. czynna 06:00 – 14:30\nSob: 06:00 - 13:00\nw dniach 12 i 19.12.2026 r. kasa czynna 06:00 – 16:30, w dniu 02.01.2027 r. kasa nieczynna\nNd i św.: Nieczynne",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/czempin/",
    "tryb": "auto"
   },
@@ -11171,15 +11178,18 @@
     },
     "nd_sw": {
      "godziny": [
+      "06:55-15:30",
       "07:30-15:30"
      ],
      "przerwy": []
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "dnia 24.12.2026 kasa czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: pn-pt 5:40-18:00\nSob: 7:30-15:35\nNd i św.: 7:30-15:30",
+   "surowe": "Pn-Pt: pn-pt 5:40-18:00\nSob: 7:30-15:35\nNd i św.: 7:30-15:30\ndnia 24.12.2026 kasa czynna\n06:55-15:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/inowroclaw/",
    "tryb": "auto"
   },
@@ -11197,6 +11207,7 @@
       "05:00-20:00"
      ],
      "przerwy": [
+      "05:00-21:00",
       "09:00-09:20",
       "12:40-12:55",
       "16:40-17:00"
@@ -11207,6 +11218,7 @@
       "05:00-20:00"
      ],
      "przerwy": [
+      "05:00-21:00",
       "09:00-09:20",
       "12:40-12:55",
       "16:40-17:00"
@@ -11217,16 +11229,23 @@
       "05:00-20:00"
      ],
      "przerwy": [
+      "05:00-15:00",
+      "05:00-21:00",
+      "07:00-20:00",
       "09:00-09:20",
       "12:40-12:55",
+      "13:00-20:00",
       "16:40-17:00"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 01 - 23.12.2026 r. oraz 02 - 09.01.2027 r. kasa czynna",
+    "w dniach 01 - 23.12.2026 r. oraz 02 - 09.01.2027 r. kasa czynna , w dniu 24.12.2026 r. czynna , w dniu 25.12.2026 r. nieczynna, w dniu 26.12.2026 r. czynna , w dniu 01.01.2027 r. czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00\nSob: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00\nNd i św.: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00",
+   "surowe": "Pn-Pt: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00\nw dniach 01 – 23.12.2026 r. oraz 02 - 09.01.2027 r. kasa czynna 05:00 – 21:00\nSob: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00\nw dniach 01 – 23.12.2026 r. oraz 02 - 09.01.2027 r. kasa czynna 05:00 – 21:00\nNd i św.: 05:00 - 20:00\nprzerwy:\n09:00 – 09:20\n12:40 – 12:55\n16:40 – 17:00\nw dniach 01 – 23.12.2026 r. oraz 02 - 09.01.2027 r. kasa czynna 05:00 – 21:00, w dniu 24.12.2026 r. czynna 05:00 – 15:00, w dniu 25.12.2026 r. nieczynna, w dniu 26.12.2026 r. czynna 07:00 – 20:00, w dniu 01.01.2027 r. czynna 13:00 – 20:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/jarocin/",
    "tryb": "auto"
   },
@@ -11269,6 +11288,8 @@
       "07:00-19:00"
      ],
      "przerwy": [
+      "06:00-21:00",
+      "06:30-16:00",
       "09:05-09:50",
       "13:10-13:30",
       "16:05-16:25"
@@ -11279,6 +11300,7 @@
       "06:30-16:00"
      ],
      "przerwy": [
+      "06:30-19:00",
       "09:05-09:50",
       "13:10-13:30"
      ]
@@ -11288,16 +11310,25 @@
       "08:15-18:45"
      ],
      "przerwy": [
+      "06:00-19:00",
+      "06:30-13:00",
+      "06:30-15:30",
+      "07:15-20:45",
       "09:05-09:50",
+      "11:15-18:45",
       "13:10-13:30",
       "16:05-16:25"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 28.12.2026 r. kasa czynna , w dniu 31.12.2026 r. czynna",
+    "w dniu 19.12.2026 r. kasa czynna",
+    "w dniach 06 i 20.12.2026 r. kasa czynna , w dniu 24.12.2026 r. czynna , w dniu 25.12.2026 r. czynna , w dniu 26.12.2026 r. czynna , w dniu 01.01.2027 r. czynna , w dniu 03.01.2027 r. czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 07:00 - 19:00\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\n16:05 – 16:25\nSob: 06:30 - 16:00\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\nNd i św.: 08:15 - 18:45\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\n16:05 – 16:25",
+   "surowe": "Pn-Pt: 07:00 - 19:00\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\n16:05 – 16:25\nw dniu 28.12.2026 r. kasa czynna 06:00 – 21:00, w dniu 31.12.2026 r. czynna 06:30 – 16:00\nSob: 06:30 - 16:00\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\nw dniu 19.12.2026 r. kasa czynna 06:30 – 19:00\nNd i św.: 08:15 - 18:45\nprzerwy:\n09:05 – 09:50\n13:10 – 13:30\n16:05 – 16:25\nw dniach 06 i 20.12.2026 r. kasa czynna 06:00 – 19:00, w dniu 24.12.2026 r. czynna 06:30 – 13:00, w dniu 25.12.2026 r. czynna 11:15 – 18:45, w dniu 26.12.2026 r. czynna 06:30 – 15:30, w dniu 01.01.2027 r. czynna 11:15 – 18:45, w dniu 03.01.2027 r. czynna 07:15 – 20:45",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/kalisz/",
    "tryb": "auto"
   },
@@ -11425,7 +11456,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:25- 14:55\nprzerwa 11:45 - 12:00\nKASA NIECZYNNA\n24.11.2026r. - 26.11.2026r.\nSob: Nieczynna\nNd i św.: Nieczynna",
+   "surowe": "Pn-Pt: 7:25- 14:55\nprzerwa 11:45 - 12:00\nkasa nieczynna\nod 07.12.2026r - 10.12.2026r.\nSob: Nieczynna\nNd i św.: Nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/kluczbork/",
    "tryb": "auto"
   },
@@ -11474,12 +11505,12 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "W dniach 02-10.11.2026 kasa czynna",
-    "W dniu 07.11.2026 kasa czynna",
-    "W dniu 01.11.2026 - kasa nieczynna, w dniach 08 i 11.11.2026 kasa czynna ."
+    "w dniach 1-4 oraz 7-11.12.2026 r. kasa czynna",
+    "w dniu 05.12.2026 r. kasa czynna",
+    "w dniu 06.12.2026 r. kasa czynna"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 19:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nW dniach 02-10.11.2026 kasa czynna 05:00 - 20:30\nSob: 06:00 - 17:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nW dniu 07.11.2026 kasa czynna 06:00 - 18:30\nNd i św.: 06:00 - 17:00\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nW dniu 01.11.2026 - kasa nieczynna, w dniach 08 i 11.11.2026 kasa czynna 06:00 - 18:00.",
+   "surowe": "Pn-Pt: 05:00 - 19:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniach 1-4 oraz 7-11.12.2026 r. kasa czynna 05:00 – 20:30\nSob: 06:00 - 17:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniu 05.12.2026 r. kasa czynna 06:00 – 18:30\nNd i św.: 06:00 - 17:00\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniu 06.12.2026 r. kasa czynna 06:00 – 18:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/koscian/",
    "tryb": "auto"
   },
@@ -11648,7 +11679,7 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:00-16:00"
+      "06:00-18:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11657,7 +11688,7 @@
     },
     "sob": {
      "godziny": [
-      "06:00-16:00"
+      "06:00-18:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11666,7 +11697,7 @@
     },
     "nd_sw": {
      "godziny": [
-      "06:00-16:00"
+      "06:00-18:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11675,9 +11706,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 31.12.2026 kasa czynna\n6:00 - 12:00",
+    "W dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:50\nSob: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nNd i św.: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30",
+   "surowe": "Pn-Pt: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:50\nUWAGA!\nW dniu 31.12.2026 kasa czynna\n6:00 - 12:00\nSob: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nNd i św.: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nUWAGA!\nW dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/krzeszowice/",
    "tryb": "auto"
   },
@@ -11715,6 +11749,7 @@
       "06:00-20:00"
      ],
      "przerwy": [
+      "06:00-15:00",
       "08:10-08:35",
       "15:15-15:35"
      ]
@@ -11733,15 +11768,20 @@
       "06:00-18:00"
      ],
      "przerwy": [
+      "06:00-15:00",
       "08:10-08:35",
+      "10:00-18:00",
       "15:15-15:35"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 31.12.2026 r. czynna",
+    "w dniu 24.12.2026 r. czynna ,\nw dniu 25.12.2026 r. czynna ,\nw dniu 26.12.2026 r. czynna ,\nw dniu 01.01.2027 r. czynna ."
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 06:00 - 20:00\nprzerwy:\n08:10 – 08:35\n15:15 - 15:35\nSob: 06:00 - 18:00\nprzerwy:\n08:10 – 08:35\n15:15 – 15:35\nNd i św.: 06:00 - 18:00\nprzerwy:\n08:10 – 08:35\n15:15 – 15:35",
+   "surowe": "Pn-Pt: 06:00 - 20:00\nprzerwy:\n08:10 – 08:35\n15:15 - 15:35\nw dniu 31.12.2026 r. czynna 06:00 – 15:00\nSob: 06:00 - 18:00\nprzerwy:\n08:10 – 08:35\n15:15 – 15:35\nNd i św.: 06:00 - 18:00\nprzerwy:\n08:10 – 08:35\n15:15 – 15:35\nw dniu 24.12.2026 r. czynna 06:00 – 15:00,\nw dniu 25.12.2026 r. czynna 10:00 – 18:00,\nw dniu 26.12.2026 r. czynna 10:00 – 18:00,\nw dniu 01.01.2027 r. czynna 10:00 – 18:00.",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/leszno/",
    "tryb": "auto"
   },
@@ -11904,7 +11944,9 @@
       "05:55-16:45"
      ],
      "przerwy": [
+      "06:00-16:50",
       "08:45-09:00",
+      "13:00-13:10",
       "13:15-13:25",
       "13:40-14:10"
      ]
@@ -11921,10 +11963,11 @@
    },
    "wyjatki": [],
    "uwagi": [
+    ", i w piątki )\nod 13.12.2026 kasa czynna",
     ", i w piątki )"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: pn-pt 5:55-16:45\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:15-13:25)\nSob: sob 6:30-15:20\n(przerwa 10:00-10:15)\nNd i św.: nieczynna",
+   "surowe": "Pn-Pt: pn-pt 5:55-16:45\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:15-13:25)\nod 13.12.2026 kasa czynna\npn-pt 06:00-16:50\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:00-13:10)\nSob: sob 6:30-15:20\n(przerwa 10:00-10:15)\nNd i św.: nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/mogilno/",
    "tryb": "auto"
   },
@@ -11942,6 +11985,7 @@
       "06:20-17:45"
      ],
      "przerwy": [
+      "06:20-14:10",
       "09:10-09:25",
       "11:05-11:45",
       "14:30-14:45"
@@ -11952,6 +11996,7 @@
       "06:20-16:30"
      ],
      "przerwy": [
+      "06:20-20:10",
       "09:10-09:25",
       "13:05-13:20"
      ]
@@ -11961,15 +12006,21 @@
       "06:20-16:35"
      ],
      "przerwy": [
+      "06:20-14:10",
+      "06:20-20:10",
       "09:10-09:25",
       "13:05-13:20"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 31.12.2026 r. kasa czynna",
+    "w dniach 05, 12, 19.12.2026 r. kasa czynna",
+    "w dniach 06, 13, 20.12.2026 r. oraz 06.01.2027 r. kasa czynna , w dniach 24 i 26.12.2026 r. czynna , w dniach 25.12.2026 r. oraz 01.01.2027 r. kasa nieczynna."
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 06:20 - 17:45\nprzerwy:\n09:10 – 09:25\n11:05 – 11:45\n14:30 – 14:45\nSob: 06:20 - 16:30\nprzerwy:\n09:10 – 09:25\n13:05 – 13:20\nNd i św.: 06:20 - 16:35\nprzerwy:\n09:10 – 09:25\n13:05 – 13:20",
+   "surowe": "Pn-Pt: 06:20 - 17:45\nprzerwy:\n09:10 – 09:25\n11:05 – 11:45\n14:30 – 14:45\nw dniu 31.12.2026 r. kasa czynna 06:20 – 14:10\nSob: 06:20 - 16:30\nprzerwy:\n09:10 – 09:25\n13:05 – 13:20\nw dniach 05, 12, 19.12.2026 r. kasa czynna 06:20 – 20:10\nNd i św.: 06:20 - 16:35\nprzerwy:\n09:10 – 09:25\n13:05 – 13:20\nw dniach 06, 13, 20.12.2026 r. oraz 06.01.2027 r. kasa czynna 06:20 – 20:10, w dniach 24 i 26.12.2026 r. czynna 06:20 – 14:10, w dniach 25.12.2026 r. oraz 01.01.2027 r. kasa nieczynna.",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/mosina/",
    "tryb": "auto"
   },
@@ -12249,17 +12300,16 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:45-18:15"
+      "07:00-16:30"
      ],
      "przerwy": [
-      "07:00-16:30",
       "09:00-09:15",
       "13:50-14:05"
      ]
     },
     "sob": {
      "godziny": [
-      "06:45-18:15"
+      "07:00-16:30"
      ],
      "przerwy": [
       "09:00-09:15",
@@ -12279,7 +12329,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:45 - 18:15\nprzerwa 09:00 - 09:15 , 13:50 - 14:05\nod 01.11.2026r\n.\n7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05\nSob: 6:45 - 18:15\nprzerwa 09:00 - 09:15;13:50 - 14:05\nNd i św.: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05",
+   "surowe": "Pn-Pt: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05\nSob: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05\nNd i św.: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/opole-glowne/",
    "tryb": "auto"
   },
@@ -12340,6 +12390,7 @@
    "dni": {
     "pn_pt": {
      "godziny": [
+      "06:00-13:00",
       "06:00-20:00"
      ],
      "przerwy": []
@@ -12359,16 +12410,21 @@
       "06:50-19:00"
      ],
      "przerwy": [
+      "06:50-14:00",
       "09:20-09:50",
+      "11:50-19:00",
       "13:20-14:00",
       "17:10-17:30"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 31.12.2026 r. kasa czynna",
+    "w dniu 24.12.2026 r. kasa czynna , w dniach 25 i 26.12.2026 r. kasa nieczynna, w dniu 01.01.2027 r. czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 20:00\nSob: 06:50 - 19:00\nprzerwy:\n09:20 – 09:50\n13:20 – 14:00\n17:10 – 17:30\nNd i św.: 06:50 - 19:00\nprzerwy:\n09:20 – 09:50\n13:20 – 14:00\n17:10 – 17:30",
+   "surowe": "Pn-Pt: 6:00 - 20:00\nw dniu 31.12.2026 r. kasa czynna 06:00 – 13:00\nSob: 06:50 - 19:00\nprzerwy:\n09:20 – 09:50\n13:20 – 14:00\n17:10 – 17:30\nNd i św.: 06:50 - 19:00\nprzerwy:\n09:20 – 09:50\n13:20 – 14:00\n17:10 – 17:30\nw dniu 24.12.2026 r. kasa czynna 06:50 – 14:00, w dniach 25 i 26.12.2026 r. kasa nieczynna, w dniu 01.01.2027 r. czynna 11:50 – 19:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/ostrow-wielkopolski/",
    "tryb": "auto"
   },
@@ -12433,6 +12489,7 @@
       "05:00-20:00"
      ],
      "przerwy": [
+      "05:00-17:00",
       "09:50-10:15",
       "12:30-13:00",
       "13:35-13:55",
@@ -12455,6 +12512,8 @@
       "05:00-20:00"
      ],
      "przerwy": [
+      "05:00-17:00",
+      "09:00-20:00",
       "09:50-10:15",
       "12:30-13:00",
       "13:35-13:55",
@@ -12463,9 +12522,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 31.12.2026 r. kasa czynna",
+    "w dniach 24, 25 i 26.12.2026 r. kasa czynna , w dniu 01.01.2027 r. kasa czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30\nSob: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30\nNd i św.: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30",
+   "surowe": "Pn-Pt: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30\nw dniu 31.12.2026 r. kasa czynna 05:00 – 17:00\nSob: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30\nNd i św.: 05:00 - 20:00\nprzerwy:\n09:50 – 10:15\n12:30 – 13:00\n13:35 – 13:55\n16:00 – 16:30\nw dniach 24, 25 i 26.12.2026 r. kasa czynna 05:00 – 17:00, w dniu 01.01.2027 r. kasa czynna 09:00 – 20:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/pila-glowna/",
    "tryb": "auto"
   },
@@ -12756,6 +12818,7 @@
       "05:45-17:15"
      ],
      "przerwy": [
+      "05:45-19:15",
       "10:15-11:15"
      ]
     },
@@ -12772,14 +12835,18 @@
       "05:45-17:00"
      ],
      "przerwy": [
+      "05:45-12:45",
       "10:15-11:15"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 01-04, 07-11, 14-18, 21-23, 27-30.12.2026 r. kasa czynna",
+    "w dniu 24.12.2026 r. kasa czynna , w dniach 25, 26.12.2026 r. oraz 01.01.2027 r. kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:45 - 17:15\nprzerwa: 10:15 - 11:15\nSob: 05:45 - 17:00\nprzerwa: 10:15 - 11:15\nNd i św.: 05:45 - 17:00\nprzerwa: 10:15 - 11:15",
+   "surowe": "Pn-Pt: 05:45 - 17:15\nprzerwa: 10:15 - 11:15\nw dniach 01-04, 07-11, 14-18, 21-23, 27-30.12.2026 r. kasa czynna 05:45 – 19:15\nSob: 05:45 - 17:00\nprzerwa: 10:15 - 11:15\nNd i św.: 05:45 - 17:00\nprzerwa: 10:15 - 11:15\nw dniu 24.12.2026 r. kasa czynna 05:45 – 12:45, w dniach 25, 26.12.2026 r. oraz 01.01.2027 r. kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/rawicz/",
    "tryb": "auto"
   },
@@ -12827,9 +12894,11 @@
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ",\nw dniu 21.12.2026 r. kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:30 – 16:00\nprzerwy: 10:30 - 10:45, 14:15 - 14:30\nSob: Nieczynna\nNd i św.: Nieczynna",
+   "surowe": "Pn-Pt: 05:30 – 16:00\nprzerwy: 10:30 - 10:45, 14:15 - 14:30\nw dniu 21.12.2026 r. kasa nieczynna\nSob: Nieczynna\nNd i św.: Nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/rokietnica/",
    "tryb": "auto"
   },
@@ -12975,10 +13044,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: 06:10-13:40"
+    "Święta: 06:10-13:40",
+    ")\ndnia 01.01.2027 kasa czynna\n("
    ],
    "pewne": false,
-   "surowe": "Pn-Pt: pn-pt 5:35-16:10\n(przerwa 10:05-10:20 oraz 11:10-11:40)\nSob: sob 5:35-13:40\n(przerwa 10:05-10:20)\nNd i św.: ndz i święta 6:10-13:40\n(przerwa 10:05-10:20)",
+   "surowe": "Pn-Pt: pn-pt 5:35-16:10\n(przerwa 10:05-10:20 oraz 11:10-11:40)\nSob: sob 5:35-13:40\n(przerwa 10:05-10:20)\nNd i św.: ndz i święta 6:10-13:40\n(przerwa 10:05-10:20)\ndnia 01.01.2027 kasa czynna\n09:10-16:40 (przerwa 11:10-11:25)",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/solec-kujawski/",
    "tryb": "auto"
   },
@@ -13021,6 +13091,7 @@
       "05:00-18:00"
      ],
      "przerwy": [
+      "05:00-18:30",
       "11:30-12:10"
      ]
     },
@@ -13029,6 +13100,7 @@
       "06:10-16:10"
      ],
      "przerwy": [
+      "06:10-18:10",
       "09:20-09:50"
      ]
     },
@@ -13037,14 +13109,19 @@
       "06:10-15:10"
      ],
      "przerwy": [
+      "06:10-18:10",
       "09:20-09:50"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 01-04, 07-11, 14-18, 21-23, 28-30.12.2026 r. kasa czynna , w dniach 04, 05, 07, 08, 11-15, 18-22, 25-28.01.2027 r. kasa czynna",
+    "w dniach 05, 12 i 19.12.2026 r. kasa czynna",
+    "w dniach 06, 13 i 20.12.2026 r. kasa czynna , w dniach 25 i 26.12.2026 r. oraz 01.01.2027 r. kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 18:00\nprzerwa: 11:30 – 12:10\nSob: 06:10 - 16:10\nprzerwa: 09:20 - 09:50\nNd i św.: 06:10 - 15:10\nprzerwa: 09:20 - 09:50",
+   "surowe": "Pn-Pt: 05:00 - 18:00\nprzerwa: 11:30 – 12:10\nw dniach 01-04, 07-11, 14-18, 21-23, 28-30.12.2026 r. kasa czynna 05:00 – 18:30, w dniach 04, 05, 07, 08, 11-15, 18-22, 25-28.01.2027 r. kasa czynna 05:00 – 18:30\nSob: 06:10 - 16:10\nprzerwa: 09:20 - 09:50\nw dniach 05, 12 i 19.12.2026 r. kasa czynna 06:10 – 18:10\nNd i św.: 06:10 - 15:10\nprzerwa: 09:20 - 09:50\nw dniach 06, 13 i 20.12.2026 r. kasa czynna 06:10 – 18:10, w dniach 25 i 26.12.2026 r. oraz 01.01.2027 r. kasa nieczynna,",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/sroda-wielkopolska/",
    "tryb": "auto"
   },
@@ -13207,6 +13284,8 @@
       "05:30-18:40"
      ],
      "przerwy": [
+      "05:30-14:10",
+      "05:30-21:00",
       "09:00-09:20",
       "13:25-13:55",
       "16:15-16:30"
@@ -13217,6 +13296,7 @@
       "05:30-18:35"
      ],
      "przerwy": [
+      "05:30-21:00",
       "09:00-09:20",
       "13:25-13:55",
       "16:15-16:30"
@@ -13227,16 +13307,24 @@
       "05:30-18:35"
      ],
      "przerwy": [
+      "05:30-14:10",
+      "05:30-21:00",
+      "08:35-18:35",
       "09:00-09:20",
+      "11:20-18:35",
       "13:25-13:55",
       "16:15-16:30"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniach 04 - 13.12.2026 r. kasa czynna , w dniu 31.12.2026 r. kasa czynna",
+    "w dniach 04 - 13.12.2026 r. kasa czynna",
+    "w dniach 04 - 13.12.2026 r. kasa czynna , w dniu 24.12.2026 r. kasa czynna , w dniu 25.12.2026 r. oraz 01.01.2027 r. kasa czynna , w dniu 26.12.2026 r. czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:30 – 18:40\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30\nSob: 05:30 – 18:35\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30\nNd i św.: 05:30 – 18:35\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30",
+   "surowe": "Pn-Pt: 05:30 – 18:40\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30\nw dniach 04 – 13.12.2026 r. kasa czynna 05:30 – 21:00, w dniu 31.12.2026 r. kasa czynna 05:30 – 14:10\nSob: 05:30 – 18:35\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30\nw dniach 04 – 13.12.2026 r. kasa czynna 05:30 – 21:00\nNd i św.: 05:30 – 18:35\nprzerwy:\n09:00 – 09:20\n13:25 – 13:55\n16:15 – 16:30\nw dniach 04 – 13.12.2026 r. kasa czynna 05:30 – 21:00, w dniu 24.12.2026 r. kasa czynna 05:30 – 14:10, w dniu 25.12.2026 r. oraz 01.01.2027 r. kasa czynna 11:20 – 18:35, w dniu 26.12.2026 r. czynna 08:35 – 18:35",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/szamotuly/",
    "tryb": "auto"
   },
@@ -13458,6 +13546,8 @@
       "05:50-18:05"
      ],
      "przerwy": [
+      "05:40-17:55",
+      "07:45-08:00",
       "07:50-08:05",
       "11:45-12:00",
       "14:45-15:00"
@@ -13468,7 +13558,7 @@
       "06:35-13:50"
      ],
      "przerwy": [
-      "07:50-08:05"
+      "07:45-08:00"
      ]
     },
     "nd_sw": {
@@ -13476,14 +13566,16 @@
       "06:35-13:50"
      ],
      "przerwy": [
-      "07:50-08:05"
+      "07:45-08:00"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ", ,\nOd 13.12.2026 kasa czynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: pn-pt 5:50-18:05\nprzerwa 7:50-8:05, 11:45-12:00, 14:45-15:00\nSob: 6:35-13:50\nprzerwa: 7:50-8:05\nNd i św.: 6:35-13:50\nprzerwa: 7:50-8:05",
+   "surowe": "Pn-Pt: pn-pt 5:50-18:05\nprzerwa 7:50-8:05, 11:45-12:00, 14:45-15:00\nOd 13.12.2026 kasa czynna\npn-pt 05:40-17:55\nprzerwa 7:45-8:00, 11:45-12:00, 14:45-15:00\nSob: 6:35-13:50\nprzerwa: 7:45-8:00\nNd i św.: 6:35-13:50\nprzerwa: 7:45-8:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/torun-wschodni/",
    "tryb": "auto"
   },
