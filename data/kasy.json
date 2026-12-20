@@ -1,53 +1,53 @@
 {
  "schemat": 1,
- "wersja": "be6a195b0205cb9e",
- "wygenerowano": "2026-12-13T09:40:49+00:00",
+ "wersja": "150fecbbd84537c6",
+ "wygenerowano": "2026-12-20T01:00:20+00:00",
  "liczba": 423,
  "zrodla": {
   "polregio": {
    "ok": true,
    "liczba": 98,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "koleje_mazowieckie": {
    "ok": true,
    "liczba": 140,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "koleje_wielkopolskie": {
    "ok": true,
    "liczba": 19,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "koleje_slaskie": {
    "ok": true,
    "liczba": 50,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "koleje_dolnoslaskie": {
    "ok": true,
    "liczba": 11,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "lka": {
    "ok": true,
    "liczba": 3,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "koleje_malopolskie": {
    "ok": true,
    "liczba": 5,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "skm": {
    "ok": true,
    "liczba": 14,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   },
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-12-13T09:40:49+00:00"
+   "pobrano": "2026-12-20T01:00:20+00:00"
   }
  },
  "swieta": [
@@ -1954,19 +1954,19 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "09:00-21:00"
+      "08:00-20:00"
      ],
      "przerwy": []
     },
     "sob": {
      "godziny": [
-      "09:00-21:00"
+      "08:00-20:00"
      ],
      "przerwy": []
     },
     "nd_sw": {
      "godziny": [
-      "09:00-21:00"
+      "08:00-20:00"
      ],
      "przerwy": []
     }
@@ -1976,7 +1976,7 @@
     "* sprzedaż biletów wyłącznie z oferty \"Bilet Lotniskowy\""
    ],
    "pewne": true,
-   "surowe": "pon-pt 09:00 - 21:00\nsob 09:00 - 21:00\nniedz i św. 09:00 - 21:00\n* sprzedaż biletów wyłącznie z oferty \"Bilet Lotniskowy\"",
+   "surowe": "pon-pt 08:00 - 20:00\nsob 08:00 - 20:00\nniedz i św. 08:00 - 20:00\n* sprzedaż biletów wyłącznie z oferty \"Bilet Lotniskowy\"",
    "zrodlo": "https://www.mazowieckie.com.pl/pl/lotnisko-modlin",
    "tryb": "auto"
   },
@@ -4570,9 +4570,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 25.12.2026 kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 14:40\nPrzerwy: 09:45 - 10:00",
+   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 14:40\nUwaga! W dniu 25.12.2026 kasa nieczynna\nPrzerwy: 09:45 - 10:00",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4611,9 +4613,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 24 - 26.12.2026\n06:00 - 17:30",
+    "W dniach 24 - 26.12.2026\n09:20 - 09:35\n13:10 - 13:25"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:40 - 21:00\nPrzerwy: 17:30 - 17:45",
+   "surowe": "Czynne 7 dni w tygodniu\n05:40 - 21:00\nUwaga! W dniach 24 - 26.12.2026\n06:00 - 17:30\nPrzerwy: 17:30 - 17:45\nUwaga! W dniach 24 - 26.12.2026\n09:20 - 09:35\n13:10 - 13:25",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4692,10 +4697,12 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Czynne 7 dniu w tygodniu"
+    "Czynne 7 dniu w tygodniu",
+    "W dniu 24.12.2026\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40",
+    "W dniu 24.12.2026\n09:00 - 09:15\n13:00 - 13:15\nUwaga! W dniach 25 - 26.12.2026\n11:00 - 11:15"
    ],
    "pewne": false,
-   "surowe": "Czynne 7 dniu w tygodniu\n05:30 - 21:00\nPrzerwy: 09:00 - 09:15\n13:00 - 13:30\n17:45 - 18:00",
+   "surowe": "Czynne 7 dniu w tygodniu\n05:30 - 21:00\nUwaga! W dniu 24.12.2026\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 09:00 - 09:15\n13:00 - 13:30\n17:45 - 18:00\nUwaga! W dniu 24.12.2026\n09:00 - 09:15\n13:00 - 13:15\nUwaga! W dniach 25 - 26.12.2026\n11:00 - 11:15",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4741,10 +4748,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Kasy biletowe znajdują się w nowym budynku dworca - wejście od ul. Piłsudskiego"
+    "Kasy biletowe znajdują się w nowym budynku dworca - wejście od ul. Piłsudskiego\nUwaga! W dniu 24.12.2026 czynne\n05:30 - 17:00\nUwaga! W dniach 25.12.2026\n07:10 - 18:40\nUwaga! W dniu 26.12.2026\n07:10 - 19:30",
+    "W dniu 24.12.2026\n09:30 - 09:45\n13:00 - 13:15\nUwaga! W dniu 25.12.2026\n10:00 - 10:15\n14:00 - 14:15\nUwaga! W dniu 26.12.2026\n10:30 - 10:45\n15:00 - 15:15"
    ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:30 - 21:00\nUwaga! Kasy biletowe znajdują się w nowym budynku dworca - wejście od ul. Piłsudskiego\nPrzerwy: 09:30 - 09:45\n13:00 - 13:30\n17:15 - 17:30",
+   "surowe": "Czynne 7 dni w tygodniu\n05:30 - 21:00\nUwaga! Kasy biletowe znajdują się w nowym budynku dworca - wejście od ul. Piłsudskiego\nUwaga! W dniu 24.12.2026 czynne\n05:30 - 17:00\nUwaga! W dniach 25.12.2026\n07:10 - 18:40\nUwaga! W dniu 26.12.2026\n07:10 - 19:30\nPrzerwy: 09:30 - 09:45\n13:00 - 13:30\n17:15 - 17:30\nUwaga! W dniu 24.12.2026\n09:30 - 09:45\n13:00 - 13:15\nUwaga! W dniu 25.12.2026\n10:00 - 10:15\n14:00 - 14:15\nUwaga! W dniu 26.12.2026\n10:30 - 10:45\n15:00 - 15:15",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4826,9 +4834,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 24.12.2026 i 26.12.2026\n07:10 - 14:40\nUwaga! W dniu 25.12.2026 kasa nieczynna",
+    "W dniu 24.12.2026 i 26.12.2026\n10:35 - 10:50"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:30 - 18:00\nPrzerwy: 08:50 - 09:05\n14:25 - 14:40",
+   "surowe": "Czynne 7 dni w tygodniu\n06:30 - 18:00\nUwaga! W dniach 24.12.2026 i 26.12.2026\n07:10 - 14:40\nUwaga! W dniu 25.12.2026 kasa nieczynna\nPrzerwy: 08:50 - 09:05\n14:25 - 14:40\nUwaga! W dniu 24.12.2026 i 26.12.2026\n10:35 - 10:50",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4881,9 +4892,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 24.12.2026 czynne\n05:15 - 16:45\nUwaga! W dniu 25.12.2026 czynne\n07:10 - 18:40\nUwaga! W dniu 26.12.2026 czynne\n05:15 - 18:40",
+    "W dniu 25.12.2026\n10:15 - 10:30\n13:15 - 13:30"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:40",
+   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:40\nUwaga! W dniu 24.12.2026 czynne\n05:15 - 16:45\nUwaga! W dniu 25.12.2026 czynne\n07:10 - 18:40\nUwaga! W dniu 26.12.2026 czynne\n05:15 - 18:40\nPrzerwy: Uwaga! W dniu 25.12.2026\n10:15 - 10:30\n13:15 - 13:30",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -4946,10 +4960,11 @@
     "Plac Oddziałów Młodzieży Powstańczej - Czynne",
     "Dworzec Główny - Czynne",
     "Centrum Obsługi Pasażera na Dworcu Głównym - Czynne",
-    "Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:00 - 13:30\n16:35 - 16:50"
+    "W dniu 24.12.2026 Plac Oddziałów Młodzieży Powstańczej - Czynne\n05:30 - 17:00\nUwaga! W dniach 25 - 26.12.2026 Plac Oddziałów Młodzieży Powstańczej - Czynne\n07:10 - 14:40\nUwaga! W dniu 24.12.2026 Dworzec Główny - Czynne\n05:15 - 19:30\nUwaga! W dniach 25 - 26.12.2026 Dworzec Główny - Czynne\n06:00 - 21:30\nUwaga! W dniach 24 - 25.12.2026 Centrum Obsługi Pasażera ma Dworcu Głównym - Nieczynne",
+    "Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:00 - 13:30\n16:35 - 16:50\nUwaga! W dniu 24.12.2026 Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:15 - 13:30\nUwaga! W dniach 25 - 26.12.2026 Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:45 - 11:00"
    ],
    "pewne": true,
-   "surowe": "Plac Oddziałów Młodzieży Powstańczej - Czynne 7 dni w tygodniu\n05:30 - 21:00\nDworzec Główny - Czynne 7 dni w tygodniu\n05:15 - 21:30\nCentrum Obsługi Pasażera na Dworcu Głównym - Czynne 7 dni w tygodniu\n08:00 - 19:30\nPrzerwy: Uwaga! Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:00 - 13:30\n16:35 - 16:50",
+   "surowe": "Plac Oddziałów Młodzieży Powstańczej - Czynne 7 dni w tygodniu\n05:30 - 21:00\nDworzec Główny - Czynne 7 dni w tygodniu\n05:15 - 21:30\nCentrum Obsługi Pasażera na Dworcu Głównym - Czynne 7 dni w tygodniu\n08:00 - 19:30\nUwaga! W dniu 24.12.2026 Plac Oddziałów Młodzieży Powstańczej - Czynne\n05:30 - 17:00\nUwaga! W dniach 25 - 26.12.2026 Plac Oddziałów Młodzieży Powstańczej - Czynne\n07:10 - 14:40\nUwaga! W dniu 24.12.2026 Dworzec Główny - Czynne\n05:15 - 19:30\nUwaga! W dniach 25 - 26.12.2026 Dworzec Główny - Czynne\n06:00 - 21:30\nUwaga! W dniach 24 - 25.12.2026 Centrum Obsługi Pasażera ma Dworcu Głównym - Nieczynne\nPrzerwy: Uwaga! Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:00 - 13:30\n16:35 - 16:50\nUwaga! W dniu 24.12.2026 Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:05 - 10:20\n13:15 - 13:30\nUwaga! W dniach 25 - 26.12.2026 Przerwy wyłącznie dla Placu Oddziałów Młodzieży Powstańczej\n10:45 - 11:00",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5087,7 +5102,7 @@
       "07:10-14:40"
      ],
      "przerwy": [
-      "10:00-10:15"
+      "09:25-09:40"
      ]
     },
     "sob": {
@@ -5095,7 +5110,7 @@
       "07:10-14:40"
      ],
      "przerwy": [
-      "10:00-10:15"
+      "09:25-09:40"
      ]
     },
     "nd_sw": {
@@ -5103,16 +5118,16 @@
       "07:10-14:40"
      ],
      "przerwy": [
-      "10:00-10:15"
+      "09:25-09:40"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "Od dnia 13.12.2026\n09:25 - 09:40"
+    "W dniu 25.12.2026 kasa nieczynna"
    ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 14:40\nPrzerwy: 10:00 - 10:15\nUwaga! Od dnia 13.12.2026\n09:25 - 09:40",
+   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 14:40\nUwaga! W dniu 25.12.2026 kasa nieczynna\nPrzerwy: 09:25 - 09:40",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5150,8 +5165,8 @@
       "06:30-18:00"
      ],
      "przerwy": [
-      "09:25-09:40",
-      "13:00-13:15"
+      "09:15-09:30",
+      "13:10-13:25"
      ]
     },
     "sob": {
@@ -5159,8 +5174,8 @@
       "06:30-18:00"
      ],
      "przerwy": [
-      "09:25-09:40",
-      "13:00-13:15"
+      "09:15-09:30",
+      "13:10-13:25"
      ]
     },
     "nd_sw": {
@@ -5168,17 +5183,18 @@
       "06:30-18:00"
      ],
      "przerwy": [
-      "09:25-09:40",
-      "13:00-13:15"
+      "09:15-09:30",
+      "13:10-13:25"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "Od dnia 13.12.2026\n09:15 - 09:30\n13:10 - 13:25"
+    "Od dnia 20.12.2026 czynne 7 dni w tygodniu\n06:40 - 18:10\nUwaga! W dniach 24 - 26.12.2026\n07:10 - 14:40",
+    "W dniach 24 - 26.12.2026\n10:15 - 10:30"
    ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:30 - 18:00\nPrzerwy: 09:25 - 09:40\n13:00 - 13:15\nUwaga! Od dnia 13.12.2026\n09:15 - 09:30\n13:10 - 13:25",
+   "surowe": "Czynne 7 dni w tygodniu\n06:30 - 18:00\nUwaga! Od dnia 20.12.2026 czynne 7 dni w tygodniu\n06:40 - 18:10\nUwaga! W dniach 24 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 09:15 - 09:30\n13:10 - 13:25\nUwaga! W dniach 24 - 26.12.2026\n10:15 - 10:30",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5236,9 +5252,9 @@
       "05:15-20:35"
      ],
      "przerwy": [
-      "08:45-09:00",
+      "07:50-08:05",
       "12:45-13:05",
-      "16:50-17:05"
+      "15:20-15:35"
      ]
     },
     "sob": {
@@ -5246,9 +5262,9 @@
       "05:15-20:35"
      ],
      "przerwy": [
-      "08:45-09:00",
+      "07:50-08:05",
       "12:45-13:05",
-      "16:50-17:05"
+      "15:20-15:35"
      ]
     },
     "nd_sw": {
@@ -5256,18 +5272,19 @@
       "05:15-20:35"
      ],
      "przerwy": [
-      "08:45-09:00",
+      "07:50-08:05",
       "12:45-13:05",
-      "16:50-17:05"
+      "15:20-15:35"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "Od dnia 13.12.2026\n07:50 - 08:05\n12:45 - 13:05\n15:20 - 15:35"
+    "W dniu 24.12.2026\n05:15 - 16:45\nUwaga! W dniach 25 - 26.12.2026\n08:00 - 15:30",
+    "W dniu 24.12.2026\n08:45 - 09:00\n12:45 - 13:00\nUwaga! W dniach 25 - 26.12.2026\n11:45 - 12:00"
    ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:35\nPrzerwy: 08:45 - 09:00\n12:45 - 13:05\n16:50 - 17:05\nUwaga! Od dnia 13.12.2026\n07:50 - 08:05\n12:45 - 13:05\n15:20 - 15:35",
+   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:35\nUwaga! W dniu 24.12.2026\n05:15 - 16:45\nUwaga! W dniach 25 - 26.12.2026\n08:00 - 15:30\nPrzerwy: 07:50 - 08:05\n12:45 - 13:05\n15:20 - 15:35\nUwaga! W dniu 24.12.2026\n08:45 - 09:00\n12:45 - 13:00\nUwaga! W dniach 25 - 26.12.2026\n11:45 - 12:00",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5349,9 +5366,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 24 - 26.12.2026\n07:10 - 14:40",
+    "W dniach 24 - 26.12.2026\n10:30 - 10:45"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 17:30\nPrzerwy: 09:30 - 09:45\n13:15 - 13:30",
+   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 17:30\nUwaga! W dniach 24 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 09:30 - 09:45\n13:15 - 13:30\nUwaga! W dniach 24 - 26.12.2026\n10:30 - 10:45",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5413,9 +5433,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 24 - 26.12.2026 czynne\n07:10 - 14:40",
+    "W dniach 24 - 26.12.2026\n10:30 - 10:45"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 18:40\nPrzerwy: 10:30 - 10:45\n14:45 - 15:00",
+   "surowe": "Czynne 7 dni w tygodniu\n07:10 - 18:40\nUwaga W dniach 24 - 26.12.2026 czynne\n07:10 - 14:40\nPrzerwy: 10:30 - 10:45\n14:45 - 15:00\nUwaga! W dniach 24 - 26.12.2026\n10:30 - 10:45",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5470,36 +5493,42 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:00-17:30"
+      "05:30-21:00"
      ],
      "przerwy": [
       "09:00-09:15",
-      "13:15-13:30"
+      "13:00-13:30",
+      "16:45-17:00"
      ]
     },
     "sob": {
      "godziny": [
-      "06:00-17:30"
+      "05:30-21:00"
      ],
      "przerwy": [
       "09:00-09:15",
-      "13:15-13:30"
+      "13:00-13:30",
+      "16:45-17:00"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "06:00-17:30"
+      "05:30-21:00"
      ],
      "przerwy": [
       "09:00-09:15",
-      "13:15-13:30"
+      "13:00-13:30",
+      "16:45-17:00"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 24 - 26.12.2026\n06:00 - 17:30",
+    "W dniach 24 - 26.12.2026\n09:00 - 09:15\n13:15 - 13:30"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 17:30\nPrzerwy: 09:00 - 09:15\n13:15 - 13:30",
+   "surowe": "Czynne 7 dni w tygodniu\n05:30 - 21:00\nUwaga! W dniach 24 - 26.12.2026\n06:00 - 17:30\nPrzerwy: 09:00 - 09:15\n13:00 - 13:30\n16:45 - 17:00\nUwaga! W dniach 24 - 26.12.2026\n09:00 - 09:15\n13:15 - 13:30",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5564,9 +5593,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 24.12.2026\n05:30 - 17:00\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40",
+    "W dniu 24.12.2026\n08:40 - 08:55\n13:15 - 13:30\nUwaga! W dniach 25 - 26.12.2026\n10:15 - 10:30"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:30 - 21:00\nPrzerwy: 08:40 - 08:55\n13:00 - 13:30\n17:10 - 17:25",
+   "surowe": "Czynne 7 dni w tygodniu\n05:30 - 21:00\nUwaga! W dniu 24.12.2026\n05:30 - 17:00\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 08:40 - 08:55\n13:00 - 13:30\n17:10 - 17:25\nUwaga! W dniu 24.12.2026\n08:40 - 08:55\n13:15 - 13:30\nUwaga! W dniach 25 - 26.12.2026\n10:15 - 10:30",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5603,36 +5635,42 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:00-17:30"
+      "06:00-21:30"
      ],
      "przerwy": [
       "09:25-09:40",
-      "13:30-13:45"
+      "13:30-14:00",
+      "17:25-17:40"
      ]
     },
     "sob": {
      "godziny": [
-      "06:00-17:30"
+      "06:00-21:30"
      ],
      "przerwy": [
       "09:25-09:40",
-      "13:30-13:45"
+      "13:30-14:00",
+      "17:25-17:40"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "06:00-17:30"
+      "06:00-21:30"
      ],
      "przerwy": [
       "09:25-09:40",
-      "13:30-13:45"
+      "13:30-14:00",
+      "17:25-17:40"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 24.12.2026\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40",
+    "W dniu 24.12.2026\n09:25 - 09:40\n13:30 - 13:45\nUwaga! W dniach 25 - 26.12.2026\n10:30 - 10:45"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 17:30\nPrzerwy: 09:25 - 09:40\n13:30 - 13:45",
+   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 21:30\nUwaga! W dniu 24.12.2026\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 09:25 - 09:40\n13:30 - 14:00\n17:25 - 17:40\nUwaga! W dniu 24.12.2026\n09:25 - 09:40\n13:30 - 13:45\nUwaga! W dniach 25 - 26.12.2026\n10:30 - 10:45",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5837,9 +5875,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 24.12.2026 czynne\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026 czynne\n07:10 - 14:40",
+    "W dniu 24.12.2026\n08:50 - 09:05\n13:30 - 13:45\nUwaga! W dniach 25 - 26.12.2026\n11:00 - 11:15"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 21:30\nPrzerwy: 08:50 - 09:05\n13:30 - 14:00\n17:15 - 17:30",
+   "surowe": "Czynne 7 dni w tygodniu\n06:00 - 21:30\nUwaga! W dniu 24.12.2026 czynne\n06:00 - 17:30\nUwaga! W dniach 25 - 26.12.2026 czynne\n07:10 - 14:40\nPrzerwy: 08:50 - 09:05\n13:30 - 14:00\n17:15 - 17:30\nUwaga! W dniu 24.12.2026\n08:50 - 09:05\n13:30 - 13:45\nUwaga! W dniach 25 - 26.12.2026\n11:00 - 11:15",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5904,9 +5945,12 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 24.12.2026\n05:15 - 16:45\nUwaga! W dniach 25 - 26.12.2026\n08:00 - 15:30",
+    "W dniu 24.12.2026\n08:05 - 08:20\n12:45 - 13:00\nUwaga! W dniach 25 - 26.12.2026\n11:30 - 11:45"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:35\nPrzerwy: 08:05 - 08:20\n12:45 - 13:05\n15:55 - 16:10",
+   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 20:35\nUwaga! W dniu 24.12.2026\n05:15 - 16:45\nUwaga! W dniach 25 - 26.12.2026\n08:00 - 15:30\nPrzerwy: 08:05 - 08:20\n12:45 - 13:05\n15:55 - 16:10\nUwaga! W dniu 24.12.2026\n08:05 - 08:20\n12:45 - 13:00\nUwaga! W dniach 25 - 26.12.2026\n11:30 - 11:45",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5924,8 +5968,8 @@
       "05:15-16:35"
      ],
      "przerwy": [
-      "07:50-08:05",
-      "13:45-14:00"
+      "08:35-08:50",
+      "14:05-14:20"
      ]
     },
     "sob": {
@@ -5933,8 +5977,8 @@
       "05:15-16:35"
      ],
      "przerwy": [
-      "07:50-08:05",
-      "13:45-14:00"
+      "08:35-08:50",
+      "14:05-14:20"
      ]
     },
     "nd_sw": {
@@ -5942,15 +5986,18 @@
       "05:15-16:35"
      ],
      "przerwy": [
-      "07:50-08:05",
-      "13:45-14:00"
+      "08:35-08:50",
+      "14:05-14:20"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniach 25 - 26.12.2026\n07:10 - 14:40",
+    "W dniach 25 - 26.12.2026\n10:45 - 11:00"
+   ],
    "pewne": true,
-   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 16:35\nPrzerwy: 07:50 - 08:05\n13:45 - 14:00",
+   "surowe": "Czynne 7 dni w tygodniu\n05:15 - 16:35\nUwaga! W dniach 25 - 26.12.2026\n07:10 - 14:40\nPrzerwy: 08:35 - 08:50\n14:05 - 14:20\nUwaga! W dniach 25 - 26.12.2026\n10:45 - 11:00",
    "zrodlo": "https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/",
    "tryb": "auto"
   },
@@ -5974,10 +6021,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "sprzedaż na 30 min. przed odjazdem pociągu"
+    "sprzedaż na 30 min. przed odjazdem pociągu",
+    "31.12.2026 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:00 – 11:00\nsprzedaż na 30 min. przed odjazdem pociągu\nSoboty\nnieczynne\nNiedziele i święta\nnieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:00 – 11:00\nsprzedaż na 30 min. przed odjazdem pociągu\nSoboty\nnieczynne\nNiedziele i święta\nnieczynne\nUwagi\n31.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6021,10 +6069,10 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "03.09. kasa czynna 05:40-17:00"
+    "24.12.2026 czynne 07:10-14:40 25.12.2026 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n5:40-21:10\nprzerwy:\n10:00-10:20\n13:10-13:40\n17:20-17:40\nSoboty\n7:10-18:30\nprzerwy:\n11:30-11:40\n13:40-14:00\nNiedziele i święta\n8:10-19:30\nprzerwy:\n11:30-11:40\n13:40-14:00\nUwagi\n03.09. kasa czynna 05:40-17:00",
+   "surowe": "Dni powszednie\n5:40-21:10\nprzerwy:\n10:00-10:20\n13:10-13:40\n17:20-17:40\nSoboty\n7:10-18:30\nprzerwy:\n11:30-11:40\n13:40-14:00\nNiedziele i święta\n8:10-19:30\nprzerwy:\n11:30-11:40\n13:40-14:00\nUwagi\n24.12.2026 czynne 07:10-14:40 25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6094,9 +6142,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 czynne 06:00-13:30 25.12.2026 nieczynne"
+   ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:00-21:30\nprzerwy:\n9:50-10:10\n13:30-14:00\n16:20-16:40\nSoboty\n6:00-17:20\nprzerwy:\n9:50 – 10:10\n13:45 – 14:05\nNiedziele i święta\n8:40 – 20:00\nprzerwy:\n12:35-12:45\n16:20-16:40\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:00-21:30\nprzerwy:\n9:50-10:10\n13:30-14:00\n16:20-16:40\nSoboty\n6:00-17:20\nprzerwy:\n9:50 – 10:10\n13:45 – 14:05\nNiedziele i święta\n8:40 – 20:00\nprzerwy:\n12:35-12:45\n16:20-16:40\nUwagi\n24.12.2026 czynne 06:00-13:30 25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6148,7 +6198,7 @@
       "06:30-16:10"
      ],
      "przerwy": [
-      "12:40-13:05"
+      "11:00-11:20"
      ]
     },
     "sob": {
@@ -6162,10 +6212,11 @@
    "wyjatki": [],
    "uwagi": [
     "Sprzedaż na 30 min. przed odjazdem pociągu",
-    "Sprzedaż na 30 min. przed odjazdem pociągu"
+    "Sprzedaż na 30 min. przed odjazdem pociągu",
+    "31.12.2026 czynne 07:30-13:30"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:30-16:10\nSprzedaż na 30 min. przed odjazdem pociągu\nprzerwa:\n12:40-13:05\nSoboty\n7:55-11:55\nSprzedaż na 30 min. przed odjazdem pociągu\nNiedziele i święta\nnieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:30-16:10\nSprzedaż na 30 min. przed odjazdem pociągu\nprzerwa:\n11:00-11:20\nSoboty\n7:55-11:55\nSprzedaż na 30 min. przed odjazdem pociągu\nNiedziele i święta\nnieczynne\nUwagi\n31.12.2026 czynne 07:30-13:30",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6183,7 +6234,7 @@
       "06:15-17:50"
      ],
      "przerwy": [
-      "11:35-12:05"
+      "11:45-12:15"
      ]
     },
     "sob": {
@@ -6201,10 +6252,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: nieczynne"
+    "Święta: nieczynne",
+    "31.12.2026 czynne 07:15-13:40"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:15-17:50\nprzerwa:\n11:35-12:05\nSoboty\n7:40-12:10\nNiedziele i święta\n7:40-12:10\nświęta nieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:15-17:50\nprzerwa:\n11:45-12:15\nSoboty\n7:40-12:10\nNiedziele i święta\n7:40-12:10\nświęta nieczynne\nUwagi\n31.12.2026 czynne 07:15-13:40",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6246,10 +6298,11 @@
    "uwagi": [
     "sprzedaż na 30 min. przed odjazdem pociągu",
     "sprzedaż na 30 min. przed odjazdem",
-    "sprzedaż na 30 min. przed odjazdem"
+    "sprzedaż na 30 min. przed odjazdem",
+    "24-26.12.2026 nieczynne 31.12.2026 czynne 07:30-13:30 01.01.2027 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:00-16:00\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 12:30-13:00\nSoboty\n7:30-13:30\nsprzedaż na 30 min. przed odjazdem\nprzerwa: 10:50-11:10\nNiedziele i święta\n7:30-13:30\nsprzedaż na 30 min. przed odjazdem\nprzerwa: 10:50-11:10\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:00-16:00\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 12:30-13:00\nSoboty\n7:30-13:30\nsprzedaż na 30 min. przed odjazdem\nprzerwa: 10:50-11:10\nNiedziele i święta\n7:30-13:30\nsprzedaż na 30 min. przed odjazdem\nprzerwa: 10:50-11:10\nUwagi\n24-26.12.2026 nieczynne 31.12.2026 czynne 07:30-13:30 01.01.2027 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6292,10 +6345,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: 06:30-14:00"
+    "Święta: 06:30-14:00",
+    "25.12.2026 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:30-17:50\nprzerwy:\n8:55-9:05\n14:20-14:40\nSoboty\n6:30-17:50\nprzerwy:\n8:55-9:05\n14:20-14:40\nNiedziele i święta\n6:30-17:50\nprzerwy:\n8:55- 9:05\n14:20-14:40\nświęta:\n6:30-14:00\nprzerwy:\n8:55-9:15\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:30-17:50\nprzerwy:\n8:55-9:05\n14:20-14:40\nSoboty\n6:30-17:50\nprzerwy:\n8:55-9:05\n14:20-14:40\nNiedziele i święta\n6:30-17:50\nprzerwy:\n8:55- 9:05\n14:20-14:40\nświęta:\n6:30-14:00\nprzerwy:\n8:55-9:15\nUwagi\n25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6337,9 +6391,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 czynne 08:40-16:10 25.12.2026 nieczynne"
+   ],
    "pewne": true,
-   "surowe": "Dni powszednie\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nSoboty\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nNiedziele i święta\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nSoboty\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nNiedziele i święta\n8:40-20:00\nprzerwy:\n12:00-12:10\n16:20-16:40\nUwagi\n24.12.2026 czynne 08:40-16:10 25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6385,10 +6441,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: 07:40-19:00"
+    "Święta: 07:40-19:00",
+    "24.12.2026 czynne 05:40-13:10"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n5:40-21:10\nprzerwy:\n10:00-10:20\n13:10-13:40\n17:20-17:40\nSoboty\n6:00-21:30\nprzerwy:\n10:00-10:20\n13:30-14:00\n17:20-17:40\nNiedziele i święta\n6:00-21:30\nprzerwy:\n10:00-10:20\n13:30-14:00\n17:20-17:40\nświęta:\n7:40-19:00\nprzerwy:\n11:40-11:50\n15:50-16:10\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n5:40-21:10\nprzerwy:\n10:00-10:20\n13:10-13:40\n17:20-17:40\nSoboty\n6:00-21:30\nprzerwy:\n10:00-10:20\n13:30-14:00\n17:20-17:40\nNiedziele i święta\n6:00-21:30\nprzerwy:\n10:00-10:20\n13:30-14:00\n17:20-17:40\nświęta:\n7:40-19:00\nprzerwy:\n11:40-11:50\n15:50-16:10\nUwagi\n24.12.2026 czynne 05:40-13:10",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6431,10 +6488,11 @@
     "sprzedaż na 30 min. przed odjazdem pociągu",
     "sprzedaż na 30 min. przed odjazdem pociągu",
     "sprzedaż na 30 min. przed odjazdem pociągu",
-    "Święta: nieczynne"
+    "Święta: nieczynne",
+    "31.12.2026 czynne 04:50-16:00"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n4:50-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nSoboty\n6:00-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nNiedziele i święta\n6:00-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nświęta nieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n4:50-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nSoboty\n6:00-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nNiedziele i święta\n6:00-17:05\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 10:45-11:45\nświęta nieczynne\nUwagi\n31.12.2026 czynne 04:50-16:00",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6477,10 +6535,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: 06:20-13:50"
+    "Święta: 06:20-13:50",
+    "25.12.2026 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nSoboty\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nNiedziele i święta\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nświęta:\n6:20-13:50\nprzerwy:\n8:30-8:50\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nSoboty\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nNiedziele i święta\n6:20-17:40\nprzerwy:\n8:30-8:40\n13:00-13:20\nświęta:\n6:20-13:50\nprzerwy:\n8:30-8:50\nUwagi\n25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6512,10 +6571,11 @@
    "wyjatki": [],
    "uwagi": [
     "sprzedaż na 30 min. przed odjazdem pociągu",
-    "sprzedaż na 30 min. przed odjazdem pociągu"
+    "sprzedaż na 30 min. przed odjazdem pociągu",
+    "31.12.2026 czynne 07:30-12:30"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n6:10-16.00\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 9:00-9:30\nSoboty\n7:30-14:30\nsprzedaż na 30 min. przed odjazdem pociągu\nNiedziele i święta\nnieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n6:10-16.00\nsprzedaż na 30 min. przed odjazdem pociągu\nprzerwa: 9:00-9:30\nSoboty\n7:30-14:30\nsprzedaż na 30 min. przed odjazdem pociągu\nNiedziele i święta\nnieczynne\nUwagi\n31.12.2026 czynne 07:30-12:30",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6586,10 +6646,11 @@
     "sprzedaż na 30 minut przed odjazdem pociągu",
     "sprzedaż na 30 minut przed odjazdem pociągu",
     "sprzedaż na 30 minut przed odjazdem pociągu",
-    "Święta: nieczynne"
+    "Święta: nieczynne",
+    "31.12.2026 czynne 04:45-16:00"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n4:45-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nSoboty\n5:30-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nNiedziele i święta\n5:30-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nświęta nieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n4:45-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nSoboty\n5:30-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nNiedziele i święta\n5:30-16:35\nsprzedaż na 30 minut przed odjazdem pociągu\nświęta nieczynne\nUwagi\n31.12.2026 czynne 04:45-16:00",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6630,10 +6691,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: nieczynne"
+    "Święta: nieczynne",
+    "31.12.2026 czynne 05:15-16:00"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n5:15-19:15\nprzerwy:\n11:45-12:45\n17:00-17:30\nSoboty\n5:15-18:00\nprzerwa:\n11:45-12:45\nNiedziele i święta\n5:15-12:00\nprzerwa:\n7:40-08:40\nświęta nieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n5:15-19:15\nprzerwy:\n11:45-12:45\n17:00-17:30\nSoboty\n5:15-18:00\nprzerwa:\n11:45-12:45\nNiedziele i święta\n5:15-12:00\nprzerwa:\n7:40-08:40\nświęta nieczynne\nUwagi\n31.12.2026 czynne 05:15-16:00",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6679,10 +6741,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: 08:10-19:30"
+    "Święta: 08:10-19:30",
+    "24.12.2026 czynne 05:10-12:40 25.12.2026 nieczynne"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nSoboty\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nNiedziele i święta\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nświęta:\n8:10-19:30\nprzerwy:\n12:40-13:00\n16:35-16:45\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nSoboty\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nNiedziele i święta\n5:10-20:30\nprzerwy:\n8:40-9:00\n12:40-13:00\n17:00-17:20\nświęta:\n8:10-19:30\nprzerwy:\n12:40-13:00\n16:35-16:45\nUwagi\n24.12.2026 czynne 05:10-12:40 25.12.2026 nieczynne",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6700,7 +6763,7 @@
       "05:30-17:15"
      ],
      "przerwy": [
-      "13:00-14:05"
+      "12:50-13:55"
      ]
     },
     "sob": {
@@ -6708,7 +6771,7 @@
       "05:30-17:15"
      ],
      "przerwy": [
-      "13:00-14:05"
+      "12:50-13:55"
      ]
     },
     "nd_sw": {
@@ -6720,10 +6783,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: nieczynne"
+    "Święta: nieczynne",
+    "31.12.2026 czynne 05:30-16:00"
    ],
    "pewne": true,
-   "surowe": "Dni powszednie\n5:30-17:15\nprzerwa:\n13:00-14:05\nSoboty\n5:30-17:15\nprzerwa:\n13:00-14:05\nNiedziele i święta\n7:30-14:10\nświęta nieczynne\nUwagi\nbrak",
+   "surowe": "Dni powszednie\n5:30-17:15\nprzerwa:\n12:50-13:55\nSoboty\n5:30-17:15\nprzerwa:\n12:50-13:55\nNiedziele i święta\n7:30-14:10\nświęta nieczynne\nUwagi\n31.12.2026 czynne 05:30-16:00",
    "zrodlo": "https://koleje-wielkopolskie.com.pl/dla-pasazera/pociag/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6734,7 +6798,7 @@
    "typ": "kasa",
    "nazwa": "Łódź Fabryczna",
    "miejscowosc": "Łódź Fabryczna",
-   "adres": "Plac Bronisława Sałacińskiego 1",
+   "adres": "pl. Bronisława Sałacińskiego 1",
    "dni": {
     "pn_pt": {
      "godziny": [
@@ -6757,13 +6821,13 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Z powodu problemów technicznych sprzedaż biletów z systemu MIGAWKA w kasie na dw. Łódź Fabryczna została zawieszona do odwołania.",
+    "Z powodu problemów technicznych sprzedaż biletów z systemu MIGAWKA w kasie na dworcu Łódź Fabryczna została zawieszona do odwołania.",
     "Hala zachodnia budynku dworca Łódź Fabryczna",
     "Kasa nr 3",
     "Kasa nr 4"
    ],
    "pewne": true,
-   "surowe": "Kasa nr 3\nCodziennie 6:30 - 18:00\nKasa nr 4\nCodziennie 6:30 - 18:00",
+   "surowe": "Kasa nr 3: codziennie 6:30–18:00\nKasa nr 4: codziennie 6:30–18:00",
    "zrodlo": "https://lka.lodzkie.pl/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6797,11 +6861,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Z powodu problemów technicznych sprzedaż biletów z systemu MIGAWKA w kasie na dw. Łódź Kaliska została zawieszona do odwołania.",
-    "budynek dworca Łódź Kaliska"
+    "Z powodu problemów technicznych sprzedaż biletów z systemu MIGAWKA w kasie na dworcu Łódź Kaliska została zawieszona do odwołania.",
+    "Budynek dworca Łódź Kaliska"
    ],
    "pewne": true,
-   "surowe": "Codziennie: 6:35 - 17:50",
+   "surowe": "Codziennie 6:35–17:50",
    "zrodlo": "https://lka.lodzkie.pl/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -6830,17 +6894,22 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Informujemy, że w związku z przebudową kasy biletowej w holu dworca PKP w Pabianicach, od",
-    "16 listopada do 22 grudnia 2026 r",
-    ". obsługa klientów będzie prowadzona w pomieszczeniu tymczasowym nr 13 na terenie dworca.",
-    "Jednocześnie informujemy,",
-    "że 14 listopada 2026 r. kasa będzie nieczynna z powodu przeniesienia do tymczasowej lokalizacji.",
-    "„Łódzka Kolej Aglomeracyjna” sp. z o.o. informuje, że w dniach 23 i 28 - 31.12.2026 r. kasa agencyjna na dworcu w Pabianicach będzie czynna w godzinach 6.00 - 14.00.",
-    "budynek dworca Pabianice (kasa agencyjna)",
-    "(dwie pierwsze każdego miesiąca)"
+    "Informujemy, że w związku z przebudową kasy biletowej w holu dworca PKP w Pabianicach od",
+    "16 listopada do 22 grudnia 2026 r.",
+    "obsługa klientów prowadzona jest w pomieszczeniu tymczasowym nr 13 na terenie dworca.",
+    "14 listopada 2026 r. kasa była nieczynna",
+    "z powodu przeniesienia do tymczasowej lokalizacji.",
+    "„Łódzka Kolej Aglomeracyjna” sp. z o.o. informuje, że",
+    "23 grudnia oraz 28–31 grudnia 2026 r.",
+    "kasa agencyjna na dworcu w Pabianicach będzie czynna w godzinach",
+    "6:00–14:00",
+    ".",
+    "Budynek dworca Pabianice (kasa agencyjna)",
+    "(dwie pierwsze",
+    "każdego miesiąca):"
    ],
    "pewne": true,
-   "surowe": "poniedziałek - piątek 6:00 - 18:00\nsobota (dwie pierwsze każdego miesiąca) 9:00 - 13:00\nniedziela oraz święta - kasa nieczynna",
+   "surowe": "Poniedziałek–piątek: 6:00–18:00\nSobota (dwie pierwsze soboty każdego miesiąca): 9:00–13:00\nNiedziela i święta: kasa nieczynna",
    "zrodlo": "https://lka.lodzkie.pl/kasy-biletowe/",
    "tryb": "auto"
   },
@@ -10600,10 +10669,9 @@
       "06:30-16:00"
      ],
      "przerwy": [
-      "06:30-16:00",
+      "06:30-15:00",
       "09:00-09:15",
-      "13:00-13:15",
-      "13:25-13:40"
+      "13:00-13:15"
      ]
     },
     "sob": {
@@ -10612,7 +10680,7 @@
      ],
      "przerwy": [
       "09:00-09:15",
-      "13:25-13:40"
+      "13:00-13:15"
      ]
     },
     "nd_sw": {
@@ -10626,9 +10694,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ",\n24 grudnia 2026 r. kasa czynna w godzinach"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40\nod 13.12.2026r.\n6:30-16:00\nprzerwa 9:00 - 9:15, 13:00-13:15\nSob: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:25-13:40\nNd i św.: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:00-13:15",
+   "surowe": "Pn-Pt: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:00-13:15\n24 grudnia 2026 r. kasa czynna w godzinach 6:30-15:00\nSob: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:00-13:15\nNd i św.: 6:30-16:00\nprzerwa 9:00 - 9:15, 13:00-13:15",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/brzeg/",
    "tryb": "auto"
   },
@@ -10688,9 +10758,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "W dniu 18.12.2026 r. kasa biletowa w Chełmie będzie nieczynna."
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 07:40 - 17:20\nPrzerwa 12:15 - 12:30, 15:25 - 15:40\nSob: 07:40 - 15:20\nPrzerwa 12:15 - 12:30\nNd i św.: 07:40 - 15:20\nPrzerwa 12:15 - 12:30",
+   "surowe": "Pn-Pt: 07:40 - 17:20\nPrzerwa 12:15 - 12:30, 15:25 - 15:40\nUWAGA!\nW dniu 18.12.2026 r. kasa biletowa w Chełmie będzie nieczynna.\nSob: 07:40 - 15:20\nPrzerwa 12:15 - 12:30\nNd i św.: 07:40 - 15:20\nPrzerwa 12:15 - 12:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/chelm/",
    "tryb": "auto"
   },
@@ -10752,8 +10824,8 @@
       "05:30-15:30"
      ],
      "przerwy": [
-      "09:30-10:30",
-      "13:30-13:45"
+      "08:00-08:15",
+      "11:10-12:10"
      ]
     },
     "sob": {
@@ -10761,8 +10833,8 @@
       "05:30-15:30"
      ],
      "przerwy": [
-      "09:45-10:00",
-      "13:30-13:45"
+      "08:00-08:15",
+      "13:00-13:15"
      ]
     },
     "nd_sw": {
@@ -10776,12 +10848,10 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026\nkasa czynna:\n5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n11:10 - 12:10",
-    "od 13.12.2026\nkasa czynna:\n5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n13:00 - 13:15",
     "1. 24.12.2026\nkasa czynna:\n6:20 - 13:20\nprzerwa:\n9:45 - 10:00\n2. 25.12.2026 - kasa nieczynna\n3. 26.12.2026\nkasa czynna:\n12:25 - 19:25\nprzerwa:\n17:30 - 17:50"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:30 - 15:30\nprzerwa:\n9:30 - 10:30\n13:30 - 13:45\nUwaga:\nod 13.12.2026\nkasa czynna:\n5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n11:10 - 12:10\nSob: 5:30 - 15:30\nprzerwa:\n9:45 - 10:00\n13:30 - 13:45\nUwaga:\nod 13.12.2026\nkasa czynna:\n5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n13:00 - 13:15\nNd i św.: 12:30 - 19:30\nprzerwa:\n17:30 - 17:50\nUwaga:\n1. 24.12.2026\nkasa czynna:\n6:20 - 13:20\nprzerwa:\n9:45 - 10:00\n2. 25.12.2026 - kasa nieczynna\n3. 26.12.2026\nkasa czynna:\n12:25 - 19:25\nprzerwa:\n17:30 - 17:50",
+   "surowe": "Pn-Pt: 5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n11:10 - 12:10\nSob: 5:30 - 15:30\nprzerwa:\n8:00 - 8:15\n13:00 - 13:15\nNd i św.: 12:30 - 19:30\nprzerwa:\n17:30 - 17:50\nUwaga:\n1. 24.12.2026\nkasa czynna:\n6:20 - 13:20\nprzerwa:\n9:45 - 10:00\n2. 25.12.2026 - kasa nieczynna\n3. 26.12.2026\nkasa czynna:\n12:25 - 19:25\nprzerwa:\n17:30 - 17:50",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/chojna/",
    "tryb": "auto"
   },
@@ -10833,12 +10903,10 @@
     },
     "sob": {
      "godziny": [
-      "06:30-15:00"
+      "06:00-13:00",
+      "06:00-16:30"
      ],
-     "przerwy": [
-      "06:00-16:30",
-      "13:25-14:05"
-     ]
+     "przerwy": []
     },
     "nd_sw": "nieczynna"
    },
@@ -10848,7 +10916,7 @@
     "w dniach 12 i 19.12.2026 r. kasa czynna , w dniu 02.01.2027 r. kasa nieczynna"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 06:00 - 17:00\nprzerwa: 13:25 - 14:05\nw dniach 14-18.12.2026 r. czynna 05:30 – 17:00, w dniu 31.12.2026 r. czynna 06:00 – 14:30\nSob: 06:30 - 15:00\nprzerwa: 13:25 - 14:05\nw dniach 12 i 19.12.2026 r. kasa czynna 06:00 – 16:30, w dniu 02.01.2027 r. kasa nieczynna\nNd i św.: Nieczynne",
+   "surowe": "Pn-Pt: 06:00 - 17:00\nprzerwa: 13:25 - 14:05\nw dniach 14-18.12.2026 r. czynna 05:30 – 17:00, w dniu 31.12.2026 r. czynna 06:00 – 14:30\nSob: 06:00 - 13:00\nw dniach 12 i 19.12.2026 r. kasa czynna 06:00 – 16:30, w dniu 02.01.2027 r. kasa nieczynna\nNd i św.: Nieczynne",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/czempin/",
    "tryb": "auto"
   },
@@ -10935,8 +11003,8 @@
       "05:40-17:10"
      ],
      "przerwy": [
-      "08:05-08:25",
-      "14:10-14:30"
+      "07:45-08:05",
+      "13:25-13:45"
      ]
     },
     "sob": {
@@ -10944,8 +11012,8 @@
       "05:40-17:10"
      ],
      "przerwy": [
-      "08:05-08:25",
-      "14:10-14:30"
+      "07:45-08:05",
+      "13:25-13:45"
      ]
     },
     "nd_sw": {
@@ -10953,18 +11021,17 @@
       "06:10-17:40"
      ],
      "przerwy": [
-      "08:05-08:25",
-      "14:10-14:30"
+      "07:45-08:05",
+      "13:25-13:45"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45",
-    "1. od 13.12.2026\nkasa czynna:\n6:10 - 17:40\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\n2. w dniach 24.12.2026-25.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45"
+    "w dniach 24.12.2026-25.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:40 - 17:10\nprzerwa:\n8:05 - 8:25\n14:10 - 14:30\nUwaga:\nod 13.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\nSob: 5:40 - 17:10\nprzerwa:\n8:05 - 8:25\n14:10 - 14:30\nUwaga:\nod 13.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\nNd i św.: 6:10 - 17:40\nprzerwa:\n8:05 - 8:25\n14:10 - 14:30\nUwaga:\n1. od 13.12.2026\nkasa czynna:\n6:10 - 17:40\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\n2. w dniach 24.12.2026-25.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45",
+   "surowe": "Pn-Pt: 5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\nSob: 5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\nNd i św.: 6:10 - 17:40\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45\nUwaga:\nw dniach 24.12.2026-25.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n7:45 - 8:05\n13:25 - 13:45",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/goleniow/",
    "tryb": "auto"
   },
@@ -10982,7 +11049,11 @@
       "06:00-19:30"
      ],
      "przerwy": [
+      "06:00-17:00",
+      "07:00-14:00",
       "10:00-10:30",
+      "10:00-18:00",
+      "12:00-19:00",
       "13:05-13:30",
       "14:05-14:35",
       "16:55-17:00"
@@ -11004,7 +11075,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 19:30\nPrzerwa:\nKasa 1 (pon - nd): 10:00 - 10:30; 14:05 - 14:35\nKasa 2 (pon - pt): 13:05 - 13:30; 16:55 - 17:00\nSob: 6:00 - 19:30\nNd i św.: 7:00 - 19:30",
+   "surowe": "Pn-Pt: 6:00 - 19:30\nPrzerwa:\nKasa 1 (pon - nd): 10:00 - 10:30; 14:05 - 14:35\nKasa 2 (pon - pt): 13:05 - 13:30; 16:55 - 17:00\n24.12.2026 r. 07:00 - 14:00\n25.12.2026 r. NIECZYNNE\n26.12.2026 r. 10:00 - 18:00\n31.12.2026 r. 06:00 - 17:00\n01.01.2026 r. 12:00 - 19:00\nSob: 6:00 - 19:30\nNd i św.: 7:00 - 19:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/gorzow-wielkopolski/",
    "tryb": "auto"
   },
@@ -11022,7 +11093,7 @@
       "06:40-15:10"
      ],
      "przerwy": [
-      "10:30-10:50"
+      "10:20-10:35"
      ]
     },
     "sob": {
@@ -11030,26 +11101,24 @@
       "07:30-15:00"
      ],
      "przerwy": [
-      "10:30-10:50"
+      "10:20-10:35"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "11:30-18:00"
+      "12:00-18:30"
      ],
      "przerwy": [
-      "13:00-13:20"
+      "13:25-13:40"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026\nkasa czynna:\n6:40 - 15:10\nprzerwa:\n10:20 - 10:35",
-    "od 13.12.2026\nkasa czynna:\n7:30 - 15:00\nprzerwa:\n10:20 - 10:35",
-    "1. od 13.12.2026\nkasa czynna:\n12:00 - 18:30\nprzerwa:\n13:25 - 13:40\n2. 24.12.2026\nkasa czynna:\n7:30 - 14:00\nprzerwa:\n10:20 - 10:35"
+    "24.12.2026\nkasa czynna:\n7:30 - 14:00\nprzerwa:\n10:20 - 10:35"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:40 - 15:10\nprzerwa:\n10:30 - 10:50\nUwaga:\nod 13.12.2026\nkasa czynna:\n6:40 - 15:10\nprzerwa:\n10:20 - 10:35\nSob: 7:30 - 15:00\nprzerwa:\n10:30 - 10:50\nUwaga:\nod 13.12.2026\nkasa czynna:\n7:30 - 15:00\nprzerwa:\n10:20 - 10:35\nNd i św.: 11:30 - 18:00\nprzerwa:\n13:00 - 13:20\nUwaga:\n1. od 13.12.2026\nkasa czynna:\n12:00 - 18:30\nprzerwa:\n13:25 - 13:40\n2. 24.12.2026\nkasa czynna:\n7:30 - 14:00\nprzerwa:\n10:20 - 10:35",
+   "surowe": "Pn-Pt: 6:40 - 15:10\nprzerwa:\n10:20 - 10:35\nSob: 7:30 - 15:00\nprzerwa:\n10:20 - 10:35\nNd i św.: 12:00 - 18:30\nprzerwa:\n13:25 - 13:40\nUwaga:\n24.12.2026\nkasa czynna:\n7:30 - 14:00\nprzerwa:\n10:20 - 10:35",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/gryfice/",
    "tryb": "auto"
   },
@@ -11067,7 +11136,7 @@
       "05:40-17:10"
      ],
      "przerwy": [
-      "09:30-09:50",
+      "09:40-10:00",
       "14:00-14:20"
      ]
     },
@@ -11076,7 +11145,7 @@
       "06:00-17:30"
      ],
      "przerwy": [
-      "09:30-09:50",
+      "09:40-10:00",
       "14:00-14:20"
      ]
     },
@@ -11085,18 +11154,16 @@
       "08:00-15:30"
      ],
      "przerwy": [
-      "09:30-09:50"
+      "09:40-10:00"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20",
-    "od 13.12.2026\nkasa czynna:\n6:00 - 17:30\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20",
-    "1. od 13.12.2026\nkasa czynna:\n8:00 - 15:30\nprzerwa:\n9:40 - 10:00\n2. w dniach 24.12.2026-25.12.2026\nkasa nieczynna"
+    "w dniach 24.12.2026-25.12.2026\nkasa nieczynna"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 5:40 - 17:10\nprzerwa:\n9:30 - 9:50\n14:00 - 14:20\nUwaga:\nod 13.12.2026\nkasa czynna:\n5:40 - 17:10\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20\nSob: 6:00 - 17:30\nprzerwa:\n9:30 - 9:50\n14:00 - 14:20\nUwaga:\nod 13.12.2026\nkasa czynna:\n6:00 - 17:30\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20\nNd i św.: 8:00 - 15:30\nprzerwa:\n9:30 - 9:50\nUwaga:\n1. od 13.12.2026\nkasa czynna:\n8:00 - 15:30\nprzerwa:\n9:40 - 10:00\n2. w dniach 24.12.2026-25.12.2026\nkasa nieczynna",
+   "surowe": "Pn-Pt: 5:40 - 17:10\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20\nSob: 6:00 - 17:30\nprzerwa:\n9:40 - 10:00\n14:00 - 14:20\nNd i św.: 8:00 - 15:30\nprzerwa:\n9:40 - 10:00\nUwaga:\nw dniach 24.12.2026-25.12.2026\nkasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/gryfino/",
    "tryb": "auto"
   },
@@ -11399,8 +11466,9 @@
       "07:00-18:30"
      ],
      "przerwy": [
-      "09:50-10:05",
-      "14:15-14:30"
+      "07:00-15:30",
+      "10:15-10:30",
+      "14:10-14:25"
      ]
     },
     "sob": {
@@ -11408,8 +11476,8 @@
       "07:00-18:30"
      ],
      "przerwy": [
-      "09:50-10:05",
-      "14:15-14:30"
+      "10:15-10:30",
+      "14:10-14:25"
      ]
     },
     "nd_sw": {
@@ -11417,15 +11485,17 @@
       "07:00-18:30"
      ],
      "przerwy": [
-      "09:50-10:05",
-      "14:15-14:30"
+      "10:15-10:30",
+      "14:10-14:25"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ";\n24 grudnia 2026 r. kasa czynna w godzinach"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:00 - 18:30\nprzerwa 9:50-10:05; 14:15-14:30\nSob: 7:00 - 18:30\nprzerwa 9:50-10:05; 14:15-14:30\nNd i św.: 7:00 - 18:30\nprzerwa 9:50-10:05; 14:15-14:30",
+   "surowe": "Pn-Pt: 7:00 - 18:30\nprzerwa 10:15-10:30; 14:10-14:25\n24 grudnia 2026 r. kasa czynna w godzinach 7:00-15:30\nSob: 7:00 - 18:30\nprzerwa 10:15-10:30; 14:10-14:25\nNd i św.: 7:00 - 18:30\nprzerwa 10:15-10:30; 14:10-14:25",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/kedzierzyn-kozle/",
    "tryb": "auto"
   },
@@ -11505,10 +11575,9 @@
       "05:00-19:30"
      ],
      "przerwy": [
-      "05:00-20:30",
-      "08:30-08:45",
-      "12:00-12:40",
-      "15:40-15:55"
+      "07:35-07:55",
+      "12:00-12:35",
+      "15:35-15:55"
      ]
     },
     "sob": {
@@ -11516,10 +11585,9 @@
       "06:00-17:30"
      ],
      "przerwy": [
-      "06:00-18:30",
-      "08:30-08:45",
-      "12:00-12:40",
-      "15:40-15:55"
+      "07:35-07:55",
+      "12:00-12:35",
+      "15:35-15:55"
      ]
     },
     "nd_sw": {
@@ -11527,21 +11595,16 @@
       "06:00-17:00"
      ],
      "przerwy": [
-      "06:00-18:00",
-      "08:30-08:45",
-      "12:00-12:40",
-      "15:40-15:55"
+      "07:35-07:55",
+      "12:00-12:35",
+      "15:35-15:55"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "w dniach 1-4 oraz 7-11.12.2026 r. kasa czynna",
-    "w dniu 05.12.2026 r. kasa czynna",
-    "w dniu 06.12.2026 r. kasa czynna"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 19:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniach 1-4 oraz 7-11.12.2026 r. kasa czynna 05:00 – 20:30\nSob: 06:00 - 17:30\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniu 05.12.2026 r. kasa czynna 06:00 – 18:30\nNd i św.: 06:00 - 17:00\nprzerwy:\n08:30 - 08:45\n12:00 - 12:40\n15:40 - 15:55\nw dniu 06.12.2026 r. kasa czynna 06:00 – 18:00",
+   "surowe": "Pn-Pt: 05:00 - 19:30\nprzerwy:\n07:35 – 07:55\n12:00 – 12:35\n15:35 – 15:55\nSob: 06:00 - 17:30\nprzerwy:\n07:35 – 07:55\n12:00 – 12:35\n15:35 – 15:55\nNd i św.: 06:00 - 17:00\nprzerwy:\n07:35 – 07:55\n12:00 – 12:35\n15:35 – 15:55\nW dniu 25.12.2026 kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/koscian/",
    "tryb": "auto"
   },
@@ -11559,7 +11622,11 @@
       "06:00-17:00"
      ],
      "przerwy": [
+      "06:00-14:00",
+      "07:00-16:00",
       "09:05-09:45",
+      "10:00-17:00",
+      "12:00-17:00",
       "13:05-13:40"
      ]
     },
@@ -11585,7 +11652,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40\nSob: 7:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40\nNd i św.: 7:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40",
+   "surowe": "Pn-Pt: 6:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40\n24.12.2026 r.\n06:00 - 14:00\n25.12.2026 r.\nNIECZYNNE\n26.12.2026 r.\n10:00 - 17:00\n31.12.2026 r.\n07:00 - 16:00\n01.01.2026 r.\n12:00 - 17:00\nSob: 7:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40\nNd i św.: 7:00 - 17:00\nprzerwa: 9:05 - 9:45; 13:05 - 13:40",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/kostrzyn/",
    "tryb": "auto"
   },
@@ -11712,7 +11779,7 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:00-18:00"
+      "06:00-16:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11721,7 +11788,7 @@
     },
     "sob": {
      "godziny": [
-      "06:00-18:00"
+      "06:00-16:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11730,7 +11797,7 @@
     },
     "nd_sw": {
      "godziny": [
-      "06:00-18:00"
+      "06:00-16:00"
      ],
      "przerwy": [
       "10:00-10:15",
@@ -11744,7 +11811,7 @@
     "W dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:50\nUWAGA!\nW dniu 31.12.2026 kasa czynna\n6:00 - 12:00\nSob: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nNd i św.: 6:00 - 18:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nUWAGA!\nW dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna",
+   "surowe": "Pn-Pt: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:50\nUWAGA!\nW dniu 31.12.2026 kasa czynna\n6:00 - 12:00\nSob: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nNd i św.: 6:00 - 16:00\nprzerwa:\n10:00 - 10:15\n13:00 - 13:30\nUWAGA!\nW dniu 24.12.2026 kasa\nnieczynna\nW dniu 25.12.2026 kasa\nnieczynna\nW dniu 26.12.2026 kasa\nnieczynna\nW dniu 01.01.2027 kasa\nnieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/krzeszowice/",
    "tryb": "auto"
   },
@@ -11974,13 +12041,11 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "05:55-16:45"
+      "06:00-16:50"
      ],
      "przerwy": [
-      "06:00-16:50",
       "08:45-09:00",
       "13:00-13:10",
-      "13:15-13:25",
       "13:40-14:10"
      ]
     },
@@ -11996,11 +12061,10 @@
    },
    "wyjatki": [],
    "uwagi": [
-    ", i w piątki )\nod 13.12.2026 kasa czynna",
     ", i w piątki )"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: pn-pt 5:55-16:45\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:15-13:25)\nod 13.12.2026 kasa czynna\npn-pt 06:00-16:50\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:00-13:10)\nSob: sob 6:30-15:20\n(przerwa 10:00-10:15)\nNd i św.: nieczynna",
+   "surowe": "Pn-Pt: pn-pt 06:00-16:50\n(przerwa 8:45-9:00, 13:40-14:10 i w piątki 13:00-13:10)\nSob: sob 6:30-15:20\n(przerwa 10:00-10:15)\nNd i św.: nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/mogilno/",
    "tryb": "auto"
   },
@@ -12113,20 +12177,20 @@
       "07:10-15:40"
      ],
      "przerwy": [
-      "11:00-11:20"
+      "10:40-11:00"
      ]
     },
     "sob": {
      "godziny": [
-      "07:10-15:40"
+      "07:10-15:30"
      ],
      "przerwy": [
-      "11:00-11:20"
+      "10:40-11:00"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "12:00-18:30"
+      "11:10-18:50"
      ],
      "przerwy": [
       "14:00-14:20"
@@ -12135,12 +12199,10 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026\nkasa czynna:\n7:10 - 15:40\nprzerwa:\n10:40 - 11:00",
-    "od 13.12.2026\nkasa czynna:\n7:10 - 15:30\nprzerwa:\n10:40 - 11:00",
-    "1. od 13.12.2026\nkasa czynna:\n11:10 - 18:50\nprzerwa:\n14:00 - 14:20\n2. w dniach 24.12.2026-25.12.2026\nkasa nieczynna\n3. 26.12.2026\nkasa czynna:\n11:40 - 18:50\nprzerwa:\n14:00 - 14:20"
+    "1. w dniach 24.12.2026-25.12.2026\nkasa nieczynna\n2. 26.12.2026\nkasa czynna:\n11:40 - 18:50\nprzerwa:\n14:00 - 14:20"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:10 - 15:40\nprzerwa:\n11:00 - 11:20\nUwaga:\nod 13.12.2026\nkasa czynna:\n7:10 - 15:40\nprzerwa:\n10:40 - 11:00\nSob: 7:10 - 15:40\nprzerwa:\n11:00 - 11:20\nUwaga:\nod 13.12.2026\nkasa czynna:\n7:10 - 15:30\nprzerwa:\n10:40 - 11:00\nNd i św.: 12:00 - 18:30\nprzerwa:\n14:00 - 14:20\nUwaga:\n1. od 13.12.2026\nkasa czynna:\n11:10 - 18:50\nprzerwa:\n14:00 - 14:20\n2. w dniach 24.12.2026-25.12.2026\nkasa nieczynna\n3. 26.12.2026\nkasa czynna:\n11:40 - 18:50\nprzerwa:\n14:00 - 14:20",
+   "surowe": "Pn-Pt: 7:10 - 15:40\nprzerwa:\n10:40 - 11:00\nSob: 7:10 - 15:30\nprzerwa:\n10:40 - 11:00\nNd i św.: 11:10 - 18:50\nprzerwa:\n14:00 - 14:20\nUwaga:\n1. w dniach 24.12.2026-25.12.2026\nkasa nieczynna\n2. 26.12.2026\nkasa czynna:\n11:40 - 18:50\nprzerwa:\n14:00 - 14:20",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/nowogard/",
    "tryb": "auto"
   },
@@ -12240,9 +12302,8 @@
       "05:00-17:00"
      ],
      "przerwy": [
-      "10:30-11:20",
-      "13:25-13:45",
-      "15:20-15:45"
+      "10:30-11:10",
+      "13:30-14:15"
      ]
     },
     "sob": {
@@ -12250,8 +12311,8 @@
       "06:00-16:00"
      ],
      "przerwy": [
-      "10:30-11:20",
-      "13:25-13:45"
+      "10:30-11:10",
+      "13:30-14:15"
      ]
     },
     "nd_sw": {
@@ -12259,15 +12320,17 @@
       "06:00-16:00"
      ],
      "przerwy": [
-      "10:30-11:20",
-      "13:25-13:45"
+      "10:30-11:10",
+      "13:30-14:15"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 25.12.2026 r. kasa nieczynna"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:00 - 17:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45\n15:20 - 15:45\nSob: 06:00 - 16:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45\nNd i św.: 06:00\n- 16:00\nprzerwy\n10:30 - 11:20\n13:25 - 13:45",
+   "surowe": "Pn-Pt: 05:00 - 17:00\nprzerwy\n10:30 - 11:10\n13:30 - 14:15\nSob: 06:00 - 16:00\nprzerwy\n10:30 - 11:10\n13:30 - 14:15\nNd i św.: 06:00\n- 16:00\nprzerwy\n10:30 - 11:10\n13:30 - 14:15\nw dniu 25.12.2026 r. kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/olesnica/",
    "tryb": "auto"
   },
@@ -12340,8 +12403,9 @@
       "07:00-16:30"
      ],
      "przerwy": [
-      "09:00-09:15",
-      "13:50-14:05"
+      "07:00-15:30",
+      "09:15-09:30",
+      "14:45-15:00"
      ]
     },
     "sob": {
@@ -12349,8 +12413,8 @@
       "07:00-16:30"
      ],
      "przerwy": [
-      "09:00-09:15",
-      "13:50-14:05"
+      "09:15-09:30",
+      "14:45-15:00"
      ]
     },
     "nd_sw": {
@@ -12358,15 +12422,17 @@
       "07:00-16:30"
      ],
      "przerwy": [
-      "09:00-09:15",
-      "13:50-14:05"
+      "09:15-09:30",
+      "14:45-15:00"
      ]
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ";\n24 grudnia 2026 r. kasa czynna w godzinach"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05\nSob: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05\nNd i św.: 7:00 - 16:30\nprzerwa 09:00 - 09:15;13:50 - 14:05",
+   "surowe": "Pn-Pt: 7:00 - 16:30\nprzerwa 09:15 - 09:30;14:45-15:00\n24 grudnia 2026 r. kasa czynna w godzinach 7:00-15:30\nSob: 7:00 - 16:30\nprzerwa 09:15 - 09:30;14:45-15:00\nNd i św.: 7:00 - 16:30\nprzerwa 09:15 - 09:30;14:45-15:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/opole-glowne/",
    "tryb": "auto"
   },
@@ -12736,29 +12802,19 @@
    "id": "polregio:puck",
    "przewoznik_id": "polregio",
    "przewoznik": "POLREGIO",
-   "typ": "kasa",
+   "typ": "nieczynna",
    "nazwa": "Puck",
    "miejscowosc": "Puck",
    "adres": "Dworcowa 10,, 84-100 Puck, kasa nr 531",
    "dni": {
-    "pn_pt": {
-     "godziny": [
-      "07:00-13:00"
-     ],
-     "przerwy": [
-      "12:15-12:30"
-     ]
-    },
+    "pn_pt": "nieczynna",
     "sob": "nieczynna",
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [
-    "kasa czynna",
-    "Od dnia 12.12.2026r. kasa będzie nieczynna."
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: kasa czynna 07:00 - 13:00, przerwa 12:15 - 12:30\nOd dnia 12.12.2026r. kasa będzie nieczynna.\nSob: kasa nieczynna\nNd i św.: kasa nieczynna",
+   "surowe": "Pn-Pt: kasa nieczynna\nSob: kasa nieczynna\nNd i św.: kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/puck-2/",
    "tryb": "auto"
   },
@@ -13275,7 +13331,7 @@
      ],
      "przerwy": [
       "10:30-10:50",
-      "14:35-14:55"
+      "14:30-14:50"
      ]
     },
     "sob": {
@@ -13284,7 +13340,7 @@
      ],
      "przerwy": [
       "10:30-10:50",
-      "14:35-14:55"
+      "13:50-14:10"
      ]
     },
     "nd_sw": {
@@ -13296,13 +13352,11 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "wtorek i środa:",
-    "od 13.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa wtorek i środa:\n10:30 - 10:50\n13:50 - 14:10",
-    "od 13.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10",
+    "środa i czwartek:",
     "w dniach 24.12.2026-25.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10"
    ],
    "pewne": true,
-   "surowe": "Pn-Pt: 7:00 - 18:30\nprzerwa wtorek i środa:\n10:30 - 10:50\n14:35 - 14:55\nUwaga:\nod 13.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa wtorek i środa:\n10:30 - 10:50\n13:50 - 14:10\nSob: 7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n14:35 - 14:55\nUwaga:\nod 13.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10\nNd i św.: 7:00 - 20:00\nUwaga:\nw dniach 24.12.2026-25.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10",
+   "surowe": "Pn-Pt: 7:00 - 18:30\nprzerwa środa i czwartek:\n10:30 - 10:50\n14:30 - 14:50\nSob: 7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10\nNd i św.: 7:00 - 20:00\nUwaga:\nw dniach 24.12.2026-25.12.2026\nkasa czynna:\n7:00 - 18:30\nprzerwa:\n10:30 - 10:50\n13:50 - 14:10",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/swinoujscie/",
    "tryb": "auto"
   },
@@ -13499,29 +13553,19 @@
    "id": "polregio:tczew",
    "przewoznik_id": "polregio",
    "przewoznik": "POLREGIO",
-   "typ": "kasa",
+   "typ": "nieczynna",
    "nazwa": "Tczew",
    "miejscowosc": "Tczew",
    "adres": "Pomorska 18, 83-110 Tczew, kasa nr 531",
    "dni": {
-    "pn_pt": {
-     "godziny": [
-      "05:50-13:00"
-     ],
-     "przerwy": [
-      "10:30-10:45"
-     ]
-    },
+    "pn_pt": "nieczynna",
     "sob": "nieczynna",
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [
-    "kasa czynna",
-    ".\nOd dnia 12.12.2026r. kasa będzie nieczynna."
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: kasa czynna 05:50 - 13:00\nprzerwa 10:30 - 10:45.\nOd dnia 12.12.2026r. kasa będzie nieczynna.\nSob: kasa nieczynna\nNd i św.: kasa nieczynna",
+   "surowe": "Pn-Pt: kasa nieczynna\nSob: kasa nieczynna\nNd i św.: kasa nieczynna",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/tczew/",
    "tryb": "auto"
   },
@@ -13581,12 +13625,10 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "05:50-18:05"
+      "05:40-17:55"
      ],
      "przerwy": [
-      "05:40-17:55",
       "07:45-08:00",
-      "07:50-08:05",
       "11:45-12:00",
       "14:45-15:00"
      ]
@@ -13609,11 +13651,9 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    ", ,\nOd 13.12.2026 kasa czynna"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: pn-pt 5:50-18:05\nprzerwa 7:50-8:05, 11:45-12:00, 14:45-15:00\nOd 13.12.2026 kasa czynna\npn-pt 05:40-17:55\nprzerwa 7:45-8:00, 11:45-12:00, 14:45-15:00\nSob: 6:35-13:50\nprzerwa: 7:45-8:00\nNd i św.: 6:35-13:50\nprzerwa: 7:45-8:00",
+   "surowe": "Pn-Pt: pn-pt 05:40-17:55\nprzerwa 7:45-8:00, 11:45-12:00, 14:45-15:00\nSob: 6:35-13:50\nprzerwa: 7:45-8:00\nNd i św.: 6:35-13:50\nprzerwa: 7:45-8:00",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/torun-wschodni/",
    "tryb": "auto"
   },
@@ -13706,9 +13746,11 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "w dniu 24.12.2026 r. kasy czynne do godziny 15.30"
+   ],
    "pewne": true,
-   "surowe": "Pn-Pt: 05:30 - 21:30\nSob: 05:30 - 21:30\nNd i św.: 05:30 - 21:30",
+   "surowe": "Pn-Pt: 05:30 - 21:30\nSob: 05:30 - 21:30\nNd i św.: 05:30 - 21:30\nw dniu 24.12.2026 r. kasy czynne do godziny 15.30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/wroclaw-glowny/",
    "tryb": "auto"
   },
@@ -13823,6 +13865,8 @@
       "06:50-16:55"
      ],
      "przerwy": [
+      "06:50-13:00",
+      "06:50-15:00",
       "08:45-09:10",
       "12:35-13:35"
      ]
@@ -13849,7 +13893,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:50 - 16:55\nprzerwa 8:45 - 9:10; 12:35 - 13:35\nSob: 6:55 - 16:55\nprzerwa 9:30 - 10:10; 13:00- 13:30\nNd i św.: 7:20 - 16:55\nprzerwa 9:10 - 9:50; 13:00- 13:30",
+   "surowe": "Pn-Pt: 6:50 - 16:55\nprzerwa 8:45 - 9:10; 12:35 - 13:35\n24.12.2026 r.\n06:50 - 13:00\n25.12.2026 r.\nNIECZYNNE\n26.12.2026 r.\nNIECZYNNE\n31.12.2026 r.\n06:50 - 15:00\n01.01.2026 r.\nNIECZYNNE\nSob: 6:55 - 16:55\nprzerwa 9:30 - 10:10; 13:00- 13:30\nNd i św.: 7:20 - 16:55\nprzerwa 9:10 - 9:50; 13:00- 13:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/zary/",
    "tryb": "auto"
   },
@@ -13884,7 +13928,11 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:00-20:30"
+      "06:00-17:00",
+      "06:00-20:30",
+      "07:00-14:00",
+      "11:00-19:00",
+      "12:00-19:00"
      ],
      "przerwy": []
     },
@@ -13904,7 +13952,7 @@
    "wyjatki": [],
    "uwagi": [],
    "pewne": true,
-   "surowe": "Pn-Pt: 6:00 - 20:30\nSob: 6:00 - 19:00\nNd i św.: 7:00 - 20:30",
+   "surowe": "Pn-Pt: 6:00 - 20:30\n24.12.2026 r.\n07:00 - 14:00\n25.12.2026 r.\nNIECZYNNE\n26.12.2026 r.\n11:00 - 19:00\n31.12.2026 r.\n06:00 - 17:00\n01.01.2026 r.\n12:00 - 19:00\nSob: 6:00 - 19:00\nNd i św.: 7:00 - 20:30",
    "zrodlo": "https://polregio.pl/pl/dla-podroznych/gdzie-kupic-bilet/kasy-biletowe/zielona-gora/",
    "tryb": "auto"
   },
