@@ -1,7 +1,7 @@
 {
  "schemat": 1,
- "wersja": "150fecbbd84537c6",
- "wygenerowano": "2026-12-20T01:00:20+00:00",
+ "wersja": "bb2a9b795e4bbef1",
+ "wygenerowano": "2026-12-26T20:50:30+00:00",
  "liczba": 423,
  "zrodla": {
   "polregio": {
@@ -47,7 +47,7 @@
   "pkp_intercity": {
    "ok": true,
    "liczba": 83,
-   "pobrano": "2026-12-20T01:00:20+00:00"
+   "pobrano": "2026-12-26T20:50:30+00:00"
   }
  },
  "swieta": [
@@ -6924,47 +6924,47 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "05:30-20:00"
+      "06:00-20:00"
      ],
      "przerwy": [
-      "11:00-11:40",
-      "15:45-16:00",
-      "19:00-19:15"
+      "11:25-12:10",
+      "15:50-16:05",
+      "19:05-19:15"
      ]
     },
     "sob": {
      "godziny": [
-      "05:30-20:00"
+      "06:00-20:00"
      ],
      "przerwy": [
-      "11:00-11:40",
-      "15:45-16:00",
-      "19:00-19:15"
+      "11:25-12:10",
+      "15:50-16:05",
+      "19:05-19:15"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "05:30-20:00"
+      "06:00-20:00"
      ],
      "przerwy": [
-      "11:00-11:40",
-      "15:45-16:00",
-      "19:00-19:15"
+      "11:25-12:10",
+      "15:50-16:05",
+      "19:05-19:15"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026 r. czynne 06:00-20:00 przerwy: 11:25-12:10, 15:50-16:05, 19:05-19:15"
+    "24 i 31.12.2026 r. czynne 06:00-15:00 przerwa: 11:25-12:10\n25.12.2026 r. nieczynne"
    ],
    "pewne": true,
-   "surowe": "05:30-20:00\nprzerwy: 11:00-11:40, 15:45-16:00, 19:00-19:15\nUwaga,\nod 13.12.2026 r. czynne 06:00-20:00 przerwy: 11:25-12:10, 15:50-16:05, 19:05-19:15",
+   "surowe": "06:00-20:00\nprzerwy: 11:25-12:10, 15:50-16:05, 19:05-19:15\nUwaga,\n24 i 31.12.2026 r. czynne 06:00-15:00 przerwa: 11:25-12:10\n25.12.2026 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:bialystok",
@@ -6995,15 +6995,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 25.12.2026 r. czynne 05:15-16:45"
+   ],
    "pewne": true,
-   "surowe": "05:15-20:45",
+   "surowe": "05:15-20:45\nUwaga,\n24 i 25.12.2026 r. czynne 05:15-16:45",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:bielsko-biala-glowna",
@@ -7041,15 +7043,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-27.12.2026 r. czynne 05:10-20:10 przerwy: 08:40-09:10, 15:00-15:30"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 05:10-20:10 przerwa: 08:40-08:55\nnd 05:10-20:10 przerwy: 08:40-09:10, 15:00-15:30",
+   "surowe": "pn-sb 05:10-20:10 przerwa: 08:40-08:55\nnd 05:10-20:10 przerwy: 08:40-09:10, 15:00-15:30\nUwaga,\n24-27.12.2026 r. czynne 05:10-20:10 przerwy: 08:40-09:10, 15:00-15:30",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:bochnia",
@@ -7097,7 +7101,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:bydgoszcz-glowna",
@@ -7128,15 +7132,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:50-17:20\n25 i 26.12.2026 r. czynne 07:05-20:10\n31.12.2026 r. czynne 05:50-20:10\n01.01.2027 r. czynne 07:05-21:20"
+   ],
    "pewne": true,
-   "surowe": "05:50-21:20",
+   "surowe": "05:50-21:20\nUwaga,\n24.12.2026 r. czynne 05:50-17:20\n25 i 26.12.2026 r. czynne 07:05-20:10\n31.12.2026 r. czynne 05:50-20:10\n01.01.2027 r. czynne 07:05-21:20",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:czestochowa",
@@ -7167,15 +7173,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. czynne 06:40-18:10"
+   ],
    "pewne": true,
-   "surowe": "06:40-20:10",
+   "surowe": "06:40-20:10\nUwaga,\n24-26.12.2026 r. czynne 06:40-18:10",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:czestochowa-stradom",
@@ -7214,15 +7222,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. czynne 07:15-14:45 przerwa: 10:30-11:00\n27.12.2026 r. czynne 07:15 -16:45 przerwy: 10:30-10:45, 14:15-14:30"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 07:15-16:45 przerwy: 10:30-10:45, 14:15-14:30\nnd 07:15-14:45 przerwa: 10:30-11:00",
+   "surowe": "pn-sb 07:15-16:45 przerwy: 10:30-10:45, 14:15-14:30\nnd 07:15-14:45 przerwa: 10:30-11:00\nUwaga,\n24-26.12.2026 r. czynne 07:15-14:45 przerwa: 10:30-11:00\n27.12.2026 r. czynne 07:15 -16:45 przerwy: 10:30-10:45, 14:15-14:30",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:debica",
@@ -7265,15 +7275,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-14:40 przerwy: 09:30-09:45, 13:45-14:00"
+   ],
    "pewne": true,
-   "surowe": "06:10-17:40\nprzerwy: 09:30-09:45, 13:45-14:00, 15:50-16:05",
+   "surowe": "06:10-17:40\nprzerwy: 09:30-09:45, 13:45-14:00, 15:50-16:05\nUwaga,\n24.12.2026 r. czynne 06:10-14:40 przerwy: 09:30-09:45, 13:45-14:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:dzialdowo",
@@ -7313,15 +7325,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 06:15-15:30, nd 07:10-15:30\nprzerwy codziennie: 09:35-09:50, 13:35-14:10",
+   "surowe": "pn-sb 06:15-15:30, nd 07:10-15:30\nprzerwy codziennie: 09:35-09:50, 13:35-14:10\nUwaga,\n24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:elblag",
@@ -7369,7 +7383,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:etravel-services-sp-z-o-o",
@@ -7400,7 +7414,7 @@
    "operator": "Biuro podróży",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-glowny",
@@ -7431,15 +7445,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:30-17:35\n25.12.2026 r. czynne 07:05-20:15\n01.01.2027 r. czynne 07:05-20:15"
+   ],
    "pewne": true,
-   "surowe": "05:30-20:15",
+   "surowe": "05:30-20:15\nUwaga,\n24.12.2026 r. czynne 05:30-17:35\n25.12.2026 r. czynne 07:05-20:15\n01.01.2027 r. czynne 07:05-20:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-glowny-centrum-obslugi-klienta",
@@ -7470,15 +7486,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    ".\n24,25,26,31.12.2026 r. nieczynne"
+   ],
    "pewne": true,
-   "surowe": "08:45-20:15",
+   "surowe": "08:45-20:15\nUwaga.\n24,25,26,31.12.2026 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-oliwa",
@@ -7518,15 +7536,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 08:00-16:30 przerwy: 11:50-12:05, 13:45-14:00\n25,26.12.2026 r. czynne 09:15-16:45 przerwy: 11:50-12:05, 13:45-14:00"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 08:00-17:30 przerwy: 11:00-11:15, 13:45-14:00\nnd 09:15-16:45 przerwy: 11:50-12:05, 13:45-14:00",
+   "surowe": "pn-sb 08:00-17:30 przerwy: 11:00-11:15, 13:45-14:00\nnd 09:15-16:45 przerwy: 11:50-12:05, 13:45-14:00\nUwaga,\n24.12.2026 r. czynne 08:00-16:30 przerwy: 11:50-12:05, 13:45-14:00\n25,26.12.2026 r. czynne 09:15-16:45 przerwy: 11:50-12:05, 13:45-14:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gdansk-wrzeszcz",
@@ -7566,15 +7586,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 07:05-16:35 przerwy: 12:00-12:15, 15:00-15:15\n25,26.12.2026 r. czynne 09:05-18:35 przerwy: 12:00-12:15, 15:00-15:15"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 07:05-18:35 przerwy: 10:25-10:40, 14:25-14:40\nnd 09:05-18:35 przerwy: 12:00-12:15, 15:00-15:15",
+   "surowe": "pn-sb 07:05-18:35 przerwy: 10:25-10:40, 14:25-14:40\nnd 09:05-18:35 przerwy: 12:00-12:15, 15:00-15:15\nUwaga,\n24.12.2026 r. czynne 07:05-16:35 przerwy: 12:00-12:15, 15:00-15:15\n25,26.12.2026 r. czynne 09:05-18:35 przerwy: 12:00-12:15, 15:00-15:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gdynia-glowna",
@@ -7605,15 +7627,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026r. czynne 05:15-17:05\n25,26.12.2026 r. czynne 07:35-20:45\n31.12.2026 r. czynne 05:15-19:05"
+   ],
    "pewne": true,
-   "surowe": "05:15-20:45",
+   "surowe": "05:15-20:45\nUwaga,\n24.12.2026r. czynne 05:15-17:05\n25,26.12.2026 r. czynne 07:35-20:45\n31.12.2026 r. czynne 05:15-19:05",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:gliwice",
@@ -7644,15 +7668,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40"
+   ],
    "pewne": true,
-   "surowe": "06:10-21:40",
+   "surowe": "06:10-21:40\nUwaga,\n24-26.12.2026 r. przerwy: 10:00-10:30, 13:40-14:10, 17:10-17:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:glogow",
@@ -7668,8 +7694,8 @@
       "05:40-17:00"
      ],
      "przerwy": [
-      "09:55-10:10",
-      "13:55-14:10"
+      "10:10-10:25",
+      "14:25-14:40"
      ]
     },
     "sob": {
@@ -7677,8 +7703,8 @@
       "08:00-17:20"
      ],
      "przerwy": [
-      "11:45-12:00",
-      "14:20-15:05"
+      "11:50-12:05",
+      "14:25-14:40"
      ]
     },
     "nd_sw": {
@@ -7686,24 +7712,24 @@
       "08:00-17:20"
      ],
      "przerwy": [
-      "11:45-12:00",
-      "14:20-15:05"
+      "11:50-12:05",
+      "14:25-14:40"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
     "sprzedaż biletów międzynarodowych wyłącznie na pociągi bezpośrednie z postojem na stacji Głogów",
-    "od 13.12.2026 r. przerwy:\npn-pt: 10:10-10:25, 14:25-14:40\nsb-nd i święta: 11:50-12:05, 14:25-14:40"
+    "24.12.2026 r. czynne 05:40-16:00 przerwy: 10:10-10:25, 14:25-14:40"
    ],
    "pewne": true,
-   "surowe": "pn-pt 05:40-17:00 przerwy: 09:55-10:10, 13:55-14:10\nsb-nd i święta 08:00-17:20 przerwy: 11:45-12:00, 14:20-15:05\nUwaga,\nod 13.12.2026 r. przerwy:\npn-pt: 10:10-10:25, 14:25-14:40\nsb-nd i święta: 11:50-12:05, 14:25-14:40",
+   "surowe": "pn-pt 05:40-17:00 przerwy: 10:10-10:25, 14:25-14:40\nsb-nd i święta 08:00-17:20 przerwy: 11:50-12:05, 14:25-14:40\nUwaga,\n24.12.2026 r. czynne 05:40-16:00 przerwy: 10:10-10:25, 14:25-14:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:ilawa",
@@ -7743,15 +7769,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-16:40 przerwy: 09:30-09:45,13:30-13:45\n25-27.12.2026 r. czynne 08:00-17:30 przerwy: 09:30-09:45,13:30-13:45"
+   ],
    "pewne": true,
-   "surowe": "pn-pt 06:10-17:40 przerwy: 09:30-09:45,13:30-13:45\nsb-nd i święta 08:00-17:30 przerwy: 09:30-09:45,13:30-13:45",
+   "surowe": "pn-pt 06:10-17:40 przerwy: 09:30-09:45,13:30-13:45\nsb-nd i święta 08:00-17:30 przerwy: 09:30-09:45,13:30-13:45\nUwaga,\n24.12.2026 r. czynne 06:10-16:40 przerwy: 09:30-09:45,13:30-13:45\n25-27.12.2026 r. czynne 08:00-17:30 przerwy: 09:30-09:45,13:30-13:45",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:jaroslaw",
@@ -7782,15 +7810,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-15:40 przerwy: 08:50-09:05, 13:00-13:15\n25,26.12.2026 r. czynne 06:10-17:40 przerwy: 09:35-09:50, 13:00-13:15"
+   ],
    "pewne": true,
-   "surowe": "06:10-17:40",
+   "surowe": "06:10-17:40\nUwaga,\n24.12.2026 r. czynne 06:10-15:40 przerwy: 08:50-09:05, 13:00-13:15\n25,26.12.2026 r. czynne 06:10-17:40 przerwy: 09:35-09:50, 13:00-13:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:jelenia-gora",
@@ -7803,47 +7833,44 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "05:15-20:00"
+      "05:25-20:00"
      ],
      "przerwy": [
       "08:45-09:00",
-      "12:30-12:40",
-      "15:45-16:00"
+      "16:15-16:30"
      ]
     },
     "sob": {
      "godziny": [
-      "05:15-20:00"
+      "05:25-20:00"
      ],
      "przerwy": [
       "08:45-09:00",
-      "12:30-12:40",
-      "15:45-16:00"
+      "16:15-16:30"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "05:15-20:00"
+      "05:25-20:00"
      ],
      "przerwy": [
       "08:45-09:00",
-      "12:30-12:40",
-      "15:45-16:00"
+      "16:15-16:30"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026 r. czynne 05:25-20:00 przerwy: 08:45-09:00, 16:15-16:30"
+    "24 i 31.12.2026 r. czynne 05:25-16:30 przerwy: 08:45-09:00, 12:25-12:40\n25.12.2026 r. czynne 08:00-19:20 przerwy: 11:35-11:50, 14:55-15:10\n26.12.2026 r. czynne 08:00-20:00 przerwy: 11:35-11:50, 14:55-15:10"
    ],
    "pewne": true,
-   "surowe": "05:15-20:00\nprzerwy: 08:45-09:00, 12:30-12:40, 15:45-16:00\nUwaga,\nod 13.12.2026 r. czynne 05:25-20:00 przerwy: 08:45-09:00, 16:15-16:30",
+   "surowe": "05:25-20:00\nprzerwy: 08:45-09:00, 16:15-16:30\nUwaga,\n24 i 31.12.2026 r. czynne 05:25-16:30 przerwy: 08:45-09:00, 12:25-12:40\n25.12.2026 r. czynne 08:00-19:20 przerwy: 11:35-11:50, 14:55-15:10\n26.12.2026 r. czynne 08:00-20:00 przerwy: 11:35-11:50, 14:55-15:10",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:katowice",
@@ -7888,7 +7915,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:katowice-centrum-obslugi-klienta",
@@ -7919,15 +7946,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 26.12.2026 r. czynne 08:00-15:40\n25.12.2026 r. nieczynne"
+   ],
    "pewne": true,
-   "surowe": "08:00-19:30",
+   "surowe": "08:00-19:30\nUwaga,\n24 i 26.12.2026 r. czynne 08:00-15:40\n25.12.2026 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:kielce",
@@ -7960,15 +7989,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:20-10:35, 14:25-14:40"
+   ],
    "pewne": true,
-   "surowe": "06:15-19:40\nw niedziele przerwa: 16:45-17:00",
+   "surowe": "06:15-19:40\nw niedziele przerwa: 16:45-17:00\nUwaga,\n24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:20-10:35, 14:25-14:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:kolobrzeg",
@@ -8013,7 +8044,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:konin",
@@ -8053,17 +8084,15 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [
-    "12.12.2026 r. nieczynne"
-   ],
+   "uwagi": [],
    "pewne": true,
-   "surowe": "08:40-17:10\nprzerwy: 12:00-12:15, 14:45-15:00\nUwaga,\n12.12.2026 r. nieczynne",
+   "surowe": "08:40-17:10\nprzerwy: 12:00-12:15, 14:45-15:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:krakow-glowny",
@@ -8102,7 +8131,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:krakow-glowny-centrum-obslugi-klienta",
@@ -8134,16 +8163,17 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "Centrum Obsługi Klienta"
+    "Centrum Obsługi Klienta",
+    "24.12.2026 r. czynne 08:30-16:00"
    ],
    "pewne": true,
-   "surowe": "08:30-20:00",
+   "surowe": "08:30-20:00\nUwaga,\n24.12.2026 r. czynne 08:30-16:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:krakow-plaszow",
@@ -8191,7 +8221,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:kutno",
@@ -8227,15 +8257,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24,25,26.12.2026 r. czynne 05:30-19:40"
+   ],
    "pewne": true,
-   "surowe": "05:30-21:00\nprzerwy: pn-sb 18:30-18:45, nd 08:00-08:15",
+   "surowe": "05:30-21:00\nprzerwy: pn-sb 18:30-18:45, nd 08:00-08:15\nUwaga,\n24,25,26.12.2026 r. czynne 05:30-19:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lancut",
@@ -8266,15 +8298,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-27.12.2026 r. nieczynne"
+   ],
    "pewne": true,
-   "surowe": "05:00-20:00",
+   "surowe": "05:00-20:00\nUwaga,\n24-27.12.2026 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lebork",
@@ -8287,41 +8321,41 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "07:30-15:30"
+      "07:00-15:00"
      ],
      "przerwy": [
-      "10:40-11:05"
+      "10:30-10:50"
      ]
     },
     "sob": {
      "godziny": [
-      "07:30-15:30"
+      "07:00-15:00"
      ],
      "przerwy": [
-      "10:40-11:05"
+      "10:30-10:50"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "07:30-15:30"
+      "07:00-15:00"
      ],
      "przerwy": [
-      "10:40-11:05"
+      "10:30-10:50"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026 r. czynne 07:00-15:00 przerwa: 10:30-10:50"
+    "24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne"
    ],
    "pewne": true,
-   "surowe": "07:30-15:30\nprzerwa: 10:40-11:05\nUwaga,\nod 13.12.2026 r. czynne 07:00-15:00 przerwa: 10:30-10:50",
+   "surowe": "07:00-15:00\nprzerwa: 10:30-10:50\nUwaga,\n24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:legnica",
@@ -8367,15 +8401,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:20-16:40 przerwy: 08:55-09:10, 12:40-13:10\n25.12.2026 r. czynne 08:00-19:20 przerwy: 12:00-12:15, 16:00-16:15\n26.12.2026 r. czynne 06:00-21:10 przerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55, 19:00-19:15\n31.12.2026 r. czynne 05:20-18:00 przerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55"
+   ],
    "pewne": true,
-   "surowe": "05:20-21:10\nprzerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55, 19:00-19:15",
+   "surowe": "05:20-21:10\nprzerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55, 19:00-19:15\nUwaga,\n24.12.2026 r. czynne 05:20-16:40 przerwy: 08:55-09:10, 12:40-13:10\n25.12.2026 r. czynne 08:00-19:20 przerwy: 12:00-12:15, 16:00-16:15\n26.12.2026 r. czynne 06:00-21:10 przerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55, 19:00-19:15\n31.12.2026 r. czynne 05:20-18:00 przerwy: 08:55-09:10, 12:40-13:10, 16:40-16:55",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:leszno",
@@ -8423,7 +8459,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lodz-fabryczna",
@@ -8462,7 +8498,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lodz-widzew",
@@ -8493,15 +8529,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24,25.12.2026 r. czynne 05:40-18:40"
+   ],
    "pewne": true,
-   "surowe": "05:40-20:00",
+   "surowe": "05:40-20:00\nUwaga,\n24,25.12.2026 r. czynne 05:40-18:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lowicz",
@@ -8544,15 +8582,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:45-17:15 przerwy: 08:45-09:00, 13:45-14:00\n25,26.12.2026 r. czynne 07:15-18:45 przerwy: 09:20-09:35, 13:45-14:00"
+   ],
    "pewne": true,
-   "surowe": "pn-pt 05:45:-21:15 przerwy: 08:45-09:00, 11:45-12:00, 13:15-13:45, 15:45-16:00, 18:00-18:15sb 05:45-17:15 przerwy: 08:45-09:00, 13:45-14:00nd 07:15-18:45 przerwy: 09:20-09:35, 13:45-14:00",
+   "surowe": "pn-pt 05:45:-21:15 przerwy: 08:45-09:00, 11:45-12:00, 13:15-13:45, 15:45-16:00, 18:00-18:15sb 05:45-17:15 przerwy: 08:45-09:00, 13:45-14:00nd 07:15-18:45 przerwy: 09:20-09:35, 13:45-14:00\nUwaga,\n24.12.2026 r. czynne 05:45-17:15 przerwy: 08:45-09:00, 13:45-14:00\n25,26.12.2026 r. czynne 07:15-18:45 przerwy: 09:20-09:35, 13:45-14:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:lublin-glowny",
@@ -8583,15 +8623,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:00-18:00"
+   ],
    "pewne": true,
-   "surowe": "05:30-21:00",
+   "surowe": "05:30-21:00\nUwaga,\n24.12.2026 r. czynne 06:00-18:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:malbork",
@@ -8624,15 +8666,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:55-16:25 przerwy: 08:40-08:55, 12:40-12:55\n25,26. 12.2026 r. czynne 08:10-19:40 przerwy: 11:20-11:35, 15:45-16:00\n31.12.2026 r. czynne 05:55-17:40 przerwy: 08:40-08:55, 12:40-12:55"
+   ],
    "pewne": true,
-   "surowe": "05:55-19:40\nw niedziele przerwa: 08:40-08:55",
+   "surowe": "05:55-19:40\nw niedziele przerwa: 08:40-08:55\nUwaga,\n24.12.2026 r. czynne 05:55-16:25 przerwy: 08:40-08:55, 12:40-12:55\n25,26. 12.2026 r. czynne 08:10-19:40 przerwy: 11:20-11:35, 15:45-16:00\n31.12.2026 r. czynne 05:55-17:40 przerwy: 08:40-08:55, 12:40-12:55",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:olsztyn",
@@ -8663,15 +8707,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-16:40\n25,26.12.2026 r. czynne 08:10-19:40 przerwy: 10:15-10:30, 15:50-16:05\n01.01.2026 r. czynne 08:10-19:40 przerwy: 10:15-10:30, 15:50-16:05"
+   ],
    "pewne": true,
-   "surowe": "06:10-19:40",
+   "surowe": "06:10-19:40\nUwaga,\n24.12.2026 r. czynne 06:10-16:40\n25,26.12.2026 r. czynne 08:10-19:40 przerwy: 10:15-10:30, 15:50-16:05\n01.01.2026 r. czynne 08:10-19:40 przerwy: 10:15-10:30, 15:50-16:05",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:opole-glowne",
@@ -8702,15 +8748,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-18:40 przerwy: 08:10-08:25, 15:10-15:25"
+   ],
    "pewne": true,
-   "surowe": "06:10-20:40",
+   "surowe": "06:10-20:40\nUwaga,\n24.12.2026 r. czynne 06:10-18:40 przerwy: 08:10-08:25, 15:10-15:25",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:piotrkow-trybunalski",
@@ -8756,15 +8804,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:00-17:30 przerwy: 08:55-09:10, 13:45-14:00\n25,26.12.2026 r. czynne 08:05-19:35 przerwy: 11:30-11:45, 16:00-16:15"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 06:00-21:30 przerwy: 08:55-09:10, 11:40-11:55, 13:30-14:00, 16:00-16:15, 18:05-18:20\nnd 08:05-19:35 przerwy: 11:30-11:45, 16:00-16:15",
+   "surowe": "pn-sb 06:00-21:30 przerwy: 08:55-09:10, 11:40-11:55, 13:30-14:00, 16:00-16:15, 18:05-18:20\nnd 08:05-19:35 przerwy: 11:30-11:45, 16:00-16:15\nUwaga,\n24.12.2026 r. czynne 06:00-17:30 przerwy: 08:55-09:10, 13:45-14:00\n25,26.12.2026 r. czynne 08:05-19:35 przerwy: 11:30-11:45, 16:00-16:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:poznan-glowny",
@@ -8803,7 +8853,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:poznan-glowny-dworzec-zachodni",
@@ -8835,7 +8885,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:przemysl",
@@ -8878,15 +8928,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. dodatkowa przrzerwa: 05:40-06:10"
+   ],
    "pewne": true,
-   "surowe": "całodobowo\nprzerwy: 01:00-01:15, 02:30-02:45, 22:30-22:45",
+   "surowe": "całodobowo\nprzerwy: 01:00-01:15, 02:30-02:45, 22:30-22:45\nUwaga,\n24.12.2026 r. dodatkowa przrzerwa: 05:40-06:10",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:pulawy-miasto",
@@ -8916,15 +8968,17 @@
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "25-26.12.2026 r. nieczynne"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 09:30-17:00 przerwa: 13:00-13:30\nnd nieczynne",
+   "surowe": "pn-sb 09:30-17:00 przerwa: 13:00-13:30\nnd nieczynne\nUwaga,\n25-26.12.2026 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:radom",
@@ -8965,16 +9019,16 @@
    },
    "wyjatki": [],
    "uwagi": [
-    "31.12.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15"
+    "24.12.2026 r. czynne 07:30-17:00 przerwy: 11:15-11:30, 16:00-16:15\n25-26.12.2026 r. czynne 09:10-18:40 przerwy: 11:15-11:30, 16:00-16:15\n31.12.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15"
    ],
    "pewne": true,
-   "surowe": "pn-sb 07:30-19:00\nnd 09:10-18:40\nprzerwy codziennie: 11:15-11:30, 16:00-16:15\nUwaga,\n31.12.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15",
+   "surowe": "pn-sb 07:30-19:00\nnd 09:10-18:40\nprzerwy codziennie: 11:15-11:30, 16:00-16:15\nUwaga,\n24.12.2026 r. czynne 07:30-17:00 przerwy: 11:15-11:30, 16:00-16:15\n25-26.12.2026 r. czynne 09:10-18:40 przerwy: 11:15-11:30, 16:00-16:15\n31.12.2026 r. czynne 07:30-18:00 przerwy: 11:15-11:30, 16:00-16:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:rybnik",
@@ -9014,15 +9068,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. czynne 07:10-16:40 przerwy: 11:00-11:15, 14:30-14:45"
+   ],
    "pewne": true,
-   "surowe": "07:10-18:40\nprzerwy: 11:00-11:15, 14:30-14:45",
+   "surowe": "07:10-18:40\nprzerwy: 11:00-11:15, 14:30-14:45\nUwaga,\n24-26.12.2026 r. czynne 07:10-16:40 przerwy: 11:00-11:15, 14:30-14:45",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:rzeszow",
@@ -9059,24 +9115,26 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:50-15:40"
+   ],
    "pewne": true,
-   "surowe": "05:50-21:20 przerwa: 19:10-19:25",
+   "surowe": "05:50-21:20 przerwa: 19:10-19:25\nUwaga,\n24.12.2026 r. czynne 05:50-15:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:skarzysko-kamienna",
    "przewoznik_id": "pkp_intercity",
    "przewoznik": "PKP INTERCITY",
    "typ": "kasa",
-   "nazwa": "Skarżysko Kamienna",
-   "miejscowosc": "Skarżysko Kamienna",
-   "adres": "26-110 Skarżysko Kamienna, al. Niepodległości 90",
+   "nazwa": "Skarżysko-Kamienna",
+   "miejscowosc": "Skarżysko-Kamienna",
+   "adres": "26-110 Skarżysko-Kamienna, al. Niepodległości 90",
    "dni": {
     "pn_pt": {
      "godziny": [
@@ -9098,15 +9156,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:15-10:30, 13:45-14:00"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 06:15-18:45\nnd 07:15-19:40",
+   "surowe": "pn-sb 06:15-18:45\nnd 07:15-19:40\nUwaga,\n24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:15-10:30, 13:45-14:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:skierniewice",
@@ -9137,15 +9197,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:15-19:00\n25 i 26.12.2026 r. czynne 05:15-20:45"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 05:15-21:15\nnd 05:15-20:45",
+   "surowe": "pn-sb 05:15-21:15\nnd 05:15-20:45\nUwaga,\n24.12.2026 r. czynne 05:15-19:00\n25 i 26.12.2026 r. czynne 05:15-20:45",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:sopot",
@@ -9185,15 +9247,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 07:05-16:35 przerwy: 10:25-10:40, 14:45-15:00\n25,26.12.2026 r. czynne 09:05-18:35 przerwy: 10:25-10:40, 14:45-15:00\n01.01.2027 r. czynne 09:05-18:35 przerwy: 10:25-10:40, 14:45-15:00"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 07:05-18:35 przerwy: 09:50-10:05, 13:40-13:55\nnd 09:05-18:35 przerwy: 11:05-11:20, 13:40-13:55",
+   "surowe": "pn-sb 07:05-18:35 przerwy: 09:50-10:05, 13:40-13:55\nnd 09:05-18:35 przerwy: 11:05-11:20, 13:40-13:55\nUwaga,\n24.12.2026 r. czynne 07:05-16:35 przerwy: 10:25-10:40, 14:45-15:00\n25,26.12.2026 r. czynne 09:05-18:35 przerwy: 10:25-10:40, 14:45-15:00\n01.01.2027 r. czynne 09:05-18:35 przerwy: 10:25-10:40, 14:45-15:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:sosnowiec",
@@ -9241,7 +9305,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:swiebodzin",
@@ -9254,9 +9318,12 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:45-15:45"
+      "06:45-16:00"
      ],
-     "przerwy": []
+     "przerwy": [
+      "07:45-08:15",
+      "11:40-13:15"
+     ]
     },
     "sob": {
      "godziny": [
@@ -9264,23 +9331,23 @@
      ],
      "przerwy": [
       "07:45-08:15",
-      "12:00-13:15"
+      "11:40-13:15"
      ]
     },
     "nd_sw": "nieczynna"
    },
    "wyjatki": [],
    "uwagi": [
-    "od 14.12.2026 r. czynne:\npn-pt 06:45-16:00; sb 07:15-14:30 przerwy pn-sb: 07:45-08:15, 11:40-13:15\nnd i święta nieczynne"
+    "24.12.2026 r. - 03.01.2027 r. nieczynne"
    ],
    "pewne": true,
-   "surowe": "pn-pt 06:45-15:45, sb 07:15-14:30przerwy: 07:45-08:15, 12:00-13:15 nd i święta nieczynne\nUwaga,\nod 14.12.2026 r. czynne:\npn-pt 06:45-16:00; sb 07:15-14:30 przerwy pn-sb: 07:45-08:15, 11:40-13:15\nnd i święta nieczynne",
+   "surowe": "pn-pt 06:45-16:00, sb 07:15-14:30\nprzerwy pn-sb: 07:45-08:15, 11:40-13:15\nnd i święta nieczynne\nUwaga,\n24.12.2026 r. - 03.01.2027 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:szczecin-glowny",
@@ -9311,15 +9378,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:20-16:50\n25.12.2026 r. czynne 07:00-20:50\n31.12.2026 r. czynne 05:20-20:20\n01.01.2027 r. czynne 07:00-20:50"
+   ],
    "pewne": true,
-   "surowe": "05:20-20:50",
+   "surowe": "05:20-20:50\nUwaga,\n24.12.2026 r. czynne 05:20-16:50\n25.12.2026 r. czynne 07:00-20:50\n31.12.2026 r. czynne 05:20-20:20\n01.01.2027 r. czynne 07:00-20:50",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:szklarska-poreba-gorna",
@@ -9332,44 +9401,44 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "08:00-19:30"
+      "08:00-18:35"
      ],
      "przerwy": [
-      "10:45-11:00",
-      "15:45-16:00"
+      "11:30-11:45",
+      "14:45-15:00"
      ]
     },
     "sob": {
      "godziny": [
-      "08:00-19:30"
+      "08:00-18:35"
      ],
      "przerwy": [
-      "10:45-11:00",
-      "15:45-16:00"
+      "11:30-11:45",
+      "14:45-15:00"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "08:00-19:30"
+      "08:00-18:35"
      ],
      "przerwy": [
-      "10:45-11:00",
-      "15:45-16:00"
+      "11:30-11:45",
+      "14:45-15:00"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026 r. czynne 08:00-18:35 przerwy: 11:30-11:45, 14:45-15:00"
+    "24.12.2026 r. czynne 08:00-15:30 przerwy: 11:30-11:45, 14:45-15:00\n25.12.2026 r. czynne 09:00-18:35 przerwy: 11:30-11:45, 14:45-15:00\n26.12.2026 r. czynne 08:00-18:35 przerwy: 11:30-11:45, 14:45-15:00\n31.12.2026 r. czynne 08:00-17:20 przerwy: 11:30-11:45, 14:45-15:00"
    ],
    "pewne": true,
-   "surowe": "08:00-19:30\nprzerwy: 10:45-11:00, 15:45-16:00\nUwaga,\nod 13.12.2026 r. czynne 08:00-18:35 przerwy: 11:30-11:45, 14:45-15:00",
+   "surowe": "08:00-18:35\nprzerwy: 11:30-11:45, 14:45-15:00\nUwaga,\n24.12.2026 r. czynne 08:00-15:30 przerwy: 11:30-11:45, 14:45-15:00\n25.12.2026 r. czynne 09:00-18:35 przerwy: 11:30-11:45, 14:45-15:00\n26.12.2026 r. czynne 08:00-18:35 przerwy: 11:30-11:45, 14:45-15:00\n31.12.2026 r. czynne 08:00-17:20 przerwy: 11:30-11:45, 14:45-15:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tarnow",
@@ -9400,15 +9469,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:15-10:30, 13:45-14:00"
+   ],
    "pewne": true,
-   "surowe": "06:15-19:40",
+   "surowe": "06:15-19:40\nUwaga,\n24 i 25.12.2026 r. czynne 06:15-17:45 przerwy: 10:15-10:30, 13:45-14:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tczew",
@@ -9439,15 +9510,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:55-16:25 przerwy: 08:55-09:10, 13:10-13:25\n25.12.2026 r. czynne 08:30-20:00 przerwy: 11:25-11:40, 15:30-15:45\n26.12.2026 r. czynne 05:55-20:00 przerwa: 08:55-09:10\n31.12.2026 r. czynne 05:55-17:25 przerwy: 08:55-09:10, 13:10-13:25\n01.01.2027 r. czynne 08:30-20:00 przerwy: 11:25-11:40, 15:30-15:45"
+   ],
    "pewne": true,
-   "surowe": "05:55-20:00",
+   "surowe": "05:55-20:00\nUwaga,\n24.12.2026 r. czynne 05:55-16:25 przerwy: 08:55-09:10, 13:10-13:25\n25.12.2026 r. czynne 08:30-20:00 przerwy: 11:25-11:40, 15:30-15:45\n26.12.2026 r. czynne 05:55-20:00 przerwa: 08:55-09:10\n31.12.2026 r. czynne 05:55-17:25 przerwy: 08:55-09:10, 13:10-13:25\n01.01.2027 r. czynne 08:30-20:00 przerwy: 11:25-11:40, 15:30-15:45",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:terespol",
@@ -9494,7 +9567,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:torun-glowny",
@@ -9525,15 +9598,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 07:15-16:45 przerwy: 09:30-09:45, 14:00-14:15\n25.12.2026 r. czynne 08:20-19:50 przerwy: 11:30-11:45, 16:00-16:15\n31.12.2026 r. czynne 07:15-18:50 przerwa: 16:00-16:15\n01.01.2027 r. czynne 08:20-19:50 przerwy: 11:30-11:45, 16:00-16:15"
+   ],
    "pewne": true,
-   "surowe": "07:15-19:50",
+   "surowe": "07:15-19:50\nUwaga,\n24.12.2026 r. czynne 07:15-16:45 przerwy: 09:30-09:45, 14:00-14:15\n25.12.2026 r. czynne 08:20-19:50 przerwy: 11:30-11:45, 16:00-16:15\n31.12.2026 r. czynne 07:15-18:50 przerwa: 16:00-16:15\n01.01.2027 r. czynne 08:20-19:50 przerwy: 11:30-11:45, 16:00-16:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tychy",
@@ -9571,15 +9646,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. czynne 08:10-15:40 przerwa: 12:30-13:00\n27.12.2026 r. czynne 08:10-17:40 przerwa: 12:30-13:00"
+   ],
    "pewne": true,
-   "surowe": "pn-pt 08:10-17:40 przerwy: 12:45-13:00, 16:40-16:55\nsb-nd 08:10-15:40 przerwa: 12:30-13:00",
+   "surowe": "pn-pt 08:10-17:40 przerwy: 12:45-13:00, 16:40-16:55\nsb-nd 08:10-15:40 przerwa: 12:30-13:00\nUwaga,\n24-26.12.2026 r. czynne 08:10-15:40 przerwa: 12:30-13:00\n27.12.2026 r. czynne 08:10-17:40 przerwa: 12:30-13:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-kontener-szczecin-dabie",
@@ -9619,15 +9696,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:10-16:40 przerwy: 10:40-10:55, 15:00-15:15\n25,26.12.2026 r. czynne 08:10-17:40 przerwy: 10:40-10:55, 15:00-15:15\n01.01.2027 r. czynne 08:10-17:40 przerwy: 10:40-10:55, 15:00-15:15"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 06:10-17:40\nnd 08:10-17:40\nprzerwy codziennie: 10:40-10:55, 15:00-15:15",
+   "surowe": "pn-sb 06:10-17:40\nnd 08:10-17:40\nprzerwy codziennie: 10:40-10:55, 15:00-15:15\nUwaga,\n24.12.2026 r. czynne 06:10-16:40 przerwy: 10:40-10:55, 15:00-15:15\n25,26.12.2026 r. czynne 08:10-17:40 przerwy: 10:40-10:55, 15:00-15:15\n01.01.2027 r. czynne 08:10-17:40 przerwy: 10:40-10:55, 15:00-15:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-w-przejsciu-podziemnym",
@@ -9667,15 +9746,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:05-16:35 przerwy: 09:30-09:45, 13:45-14:0025,26.12.2026 r. czynne 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:1501.01.2027 r. czynne 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:15"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 06:05-17:35 przerwy: 09:30-09:45, 13:45-14:00\nnd 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:15",
+   "surowe": "pn-sb 06:05-17:35 przerwy: 09:30-09:45, 13:45-14:00\nnd 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:15\nUwaga,\n24.12.2026 r. czynne 06:05-16:35 przerwy: 09:30-09:45, 13:45-14:0025,26.12.2026 r. czynne 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:1501.01.2027 r. czynne 09:35-17:05 przerwy: 12:00-12:15, 15:00-15:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:tymczasowy-znajduje-sie-w-sasiadujacym-z-obecnym-dworcem-biurowcu-wejscie-od-strony-ul-m-konopnickiej",
@@ -9715,15 +9796,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:45-16:15 przerwy: 10:25-10:40, 14:45-15:00\n25,26.12.2026 r. czynne 08:45-18:15 przerwy: 10:25-10:40, 14:45-15:00\n01.01.2027 r. czynne 08:45-18:15 przerwy: 10:25-10:40, 14:45-15:00"
+   ],
    "pewne": true,
-   "surowe": "pn-sb 6:45-18:15\nnd 8:45-18:15\nprzerwy codziennie: 10:25-10:40, 14:45-15:00",
+   "surowe": "pn-sb 6:45-18:15\nnd 8:45-18:15\nprzerwy codziennie: 10:25-10:40, 14:45-15:00\nUwaga,\n24.12.2026 r. czynne 06:45-16:15 przerwy: 10:25-10:40, 14:45-15:00\n25,26.12.2026 r. czynne 08:45-18:15 przerwy: 10:25-10:40, 14:45-15:00\n01.01.2027 r. czynne 08:45-18:15 przerwy: 10:25-10:40, 14:45-15:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:ustka",
@@ -9736,42 +9819,41 @@
    "dni": {
     "pn_pt": {
      "godziny": [
-      "06:50-13:50"
+      "07:00-14:00"
      ],
      "przerwy": [
-      "11:30-11:50"
+      "11:40-12:00"
      ]
     },
     "sob": {
      "godziny": [
-      "06:50-13:50"
+      "07:00-14:00"
      ],
      "przerwy": [
-      "11:30-11:50"
+      "11:40-12:00"
      ]
     },
     "nd_sw": {
      "godziny": [
-      "06:50-13:50"
+      "07:00-14:00"
      ],
      "przerwy": [
-      "11:30-11:50"
+      "11:40-12:00"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "Święta: nieczynne",
-    "od 13.12.2026 r. czynne 07:00-14:00 przerwa: 11:40-12:00"
+    "24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne"
    ],
    "pewne": true,
-   "surowe": "06:50-13:50 przerwa: 11:30-11:50\nświęta nieczynne\nUwaga,\nod 13.12.2026 r. czynne 07:00-14:00 przerwa: 11:40-12:00",
+   "surowe": "07:00-14:00\nprzerwa: 11:40-12:00\nUwaga,\n24,25,26.12.2026 r. nieczynne\n01,02,06.01.2027 r. nieczynne",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:walbrzych-miasto",
@@ -9814,15 +9896,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:30-16:00 przerwy: 08:35-08:50, 13:10-13:30\n25 i 26.12.2026 r. czynne 08:30-19:50 przerwy: 11:30-11:45, 15:45-16:00\n31.12.2026 r. czynne 05:30-17:00 przerwy: 08:35-08:50, 13:10-13:30"
+   ],
    "pewne": true,
-   "surowe": "05:30-20:45\nprzerwy: 08:35-08:50, 13:10-13:30, 16:35-16:50",
+   "surowe": "05:30-20:45\nprzerwy: 08:35-08:50, 13:10-13:30, 16:35-16:50\nUwaga,\n24.12.2026 r. czynne 05:30-16:00 przerwy: 08:35-08:50, 13:10-13:30\n25 i 26.12.2026 r. czynne 08:30-19:50 przerwy: 11:30-11:45, 15:45-16:00\n31.12.2026 r. czynne 05:30-17:00 przerwy: 08:35-08:50, 13:10-13:30",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-centralna",
@@ -9861,7 +9945,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-centralna-centrum-obslugi-klienta",
@@ -9892,15 +9976,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 31.12.2026 r. czynne 08:30-16:00\n25-26.12.2026 r. nieczynne\n01.01.2027 r. czynne 12:30-20:00"
+   ],
    "pewne": true,
-   "surowe": "08:30-20:00",
+   "surowe": "08:30-20:00\nUwaga,\n24 i 31.12.2026 r. czynne 08:30-16:00\n25-26.12.2026 r. nieczynne\n01.01.2027 r. czynne 12:30-20:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-wschodnia",
@@ -9945,7 +10031,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia",
@@ -9982,15 +10068,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 31.12.2026 r. przerwy: 00:00-00:30, 19:10-19:40"
+   ],
    "pewne": true,
-   "surowe": "całodobowo\nprzerwa: 00:00-00:30",
+   "surowe": "całodobowo\nprzerwa: 00:00-00:30\nUwaga,\n24 i 31.12.2026 r. przerwy: 00:00-00:30, 19:10-19:40",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia-2",
@@ -10021,15 +10109,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 05:50-20:00 przerwa: 15:45-16:00\n25-26.12.2026 r. i 01.01.2027 r. czynne 09:10-20:00 przerwy: 11:30-11:45, 15:45-16:00"
+   ],
    "pewne": true,
-   "surowe": "05:50-20:00",
+   "surowe": "05:50-20:00\nUwaga,\n24.12.2026 r. czynne 05:50-20:00 przerwa: 15:45-16:00\n25-26.12.2026 r. i 01.01.2027 r. czynne 09:10-20:00 przerwy: 11:30-11:45, 15:45-16:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:warszawa-zachodnia-centrum-obslugi-klienta",
@@ -10060,7 +10150,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:why-not-travel",
@@ -10089,7 +10179,7 @@
    "operator": "Biuro podróży",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:wloclawek",
@@ -10123,15 +10213,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 06:45-16:15 przerwy: 09:00-09:15, 13:00-13:15\n25.12.2026 r. i 01.01.2027 r. czynne 08:45-18:15 przerwy: 11:15-11:30, 14:45-15:00\n26 i 31.12.2026 r. przerwy: 09:00-09:15, 13:00-13:15"
+   ],
    "pewne": true,
-   "surowe": "06:45-18:15\nw niedziele przerwy: 09:00-09:15, 13:00-13:15",
+   "surowe": "06:45-18:15\nw niedziele przerwy: 09:00-09:15, 13:00-13:15\nUwaga,\n24.12.2026 r. czynne 06:45-16:15 przerwy: 09:00-09:15, 13:00-13:15\n25.12.2026 r. i 01.01.2027 r. czynne 08:45-18:15 przerwy: 11:15-11:30, 14:45-15:00\n26 i 31.12.2026 r. przerwy: 09:00-09:15, 13:00-13:15",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:wloszczowa-polnoc",
@@ -10171,7 +10263,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:wolow",
@@ -10188,7 +10280,7 @@
      ],
      "przerwy": [
       "10:35-10:50",
-      "14:45-15:00"
+      "14:40-14:55"
      ]
     },
     "sob": {
@@ -10196,7 +10288,7 @@
       "08:45-18:05"
      ],
      "przerwy": [
-      "12:45-13:15"
+      "12:40-13:10"
      ]
     },
     "nd_sw": {
@@ -10204,22 +10296,22 @@
       "08:45-18:05"
      ],
      "przerwy": [
-      "12:45-13:15"
+      "12:40-13:10"
      ]
     }
    },
    "wyjatki": [],
    "uwagi": [
-    "od 13.12.2026 r. przerwy:\npn-pt: 10:35-10:50, 14:40-14:55\nsb-nd i święta: 12:40-13:10"
+    "23.12.2026 r. czynne 09:00-18:05 przerwy: 10:35-10:50, 14:40-14:55\n24.12.2026 r. czynne 06:45-16:00 przerwy: 09:45-10:00, 12:45-13:00\n31.12.2026 r. czynne 06:45-17:00 przerwy: 09:45-10:00, 12:45-13:00"
    ],
    "pewne": true,
-   "surowe": "pn-pt 06:45-18:05 przerwy: 10:35-10:50, 14:45-15:00\nsb-nd i święta 08:45-18:05 przerwa: 12:45-13:15\nUwaga,\nod 13.12.2026 r. przerwy:\npn-pt: 10:35-10:50, 14:40-14:55\nsb-nd i święta: 12:40-13:10",
+   "surowe": "pn-pt 06:45-18:05 przerwy: 10:35-10:50, 14:40-14:55\nsb-nd i święta 08:45-18:05 przerwa: 12:40-13:10\nUwaga,\n23.12.2026 r. czynne 09:00-18:05 przerwy: 10:35-10:50, 14:40-14:55\n24.12.2026 r. czynne 06:45-16:00 przerwy: 09:45-10:00, 12:45-13:00\n31.12.2026 r. czynne 06:45-17:00 przerwy: 09:45-10:00, 12:45-13:00",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "kasa agencyjna",
    "sprzedaz_miedzynarodowa": false,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:wroclaw-glowny",
@@ -10258,7 +10350,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:wroclaw-glowny-centrum-obslugi-klienta",
@@ -10289,15 +10381,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24 i 31.12.2026 r. czynne 09:00-17:30\n25.12.2026 r. nieczynne\n01.01.2027 r. czynne 13:00-20:30"
+   ],
    "pewne": true,
-   "surowe": "09:00-20:30",
+   "surowe": "09:00-20:30\nUwaga,\n24 i 31.12.2026 r. czynne 09:00-17:30\n25.12.2026 r. nieczynne\n01.01.2027 r. czynne 13:00-20:30",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:zabrze",
@@ -10337,15 +10431,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24-26.12.2026 r. czynne 07:10-18:40 przerwy: 10:30-10:45, 15:20-15:35"
+   ],
    "pewne": true,
-   "surowe": "07:10-18:45\nprzerwy: 10:30-11:00,15:20-15:50",
+   "surowe": "07:10-18:45\nprzerwy: 10:30-11:00,15:20-15:50\nUwaga,\n24-26.12.2026 r. czynne 07:10-18:40 przerwy: 10:30-10:45, 15:20-15:35",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:zakopane",
@@ -10376,15 +10472,17 @@
     }
    },
    "wyjatki": [],
-   "uwagi": [],
+   "uwagi": [
+    "24.12.2026 r. czynne 07.30-15:00 przerwy: 10:00-10:15, 12:30-12:45\n25.12.2026 r. - 01.01.2027 r. czynne 07:30-21:10"
+   ],
    "pewne": true,
-   "surowe": "07:30-19:00",
+   "surowe": "07:30-19:00\nUwaga,\n24.12.2026 r. czynne 07.30-15:00 przerwy: 10:00-10:15, 12:30-12:45\n25.12.2026 r. - 01.01.2027 r. czynne 07:30-21:10",
    "zrodlo": "https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/wyszukiwarka-kas-i-biletomatow.html",
    "tryb": "przegladarka",
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:zawiercie",
@@ -10432,7 +10530,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:zebrzydowice",
@@ -10465,7 +10563,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "pkp_intercity:zielona-gora",
@@ -10516,7 +10614,7 @@
    "operator": "PKP Intercity",
    "sprzedaz_miedzynarodowa": true,
    "platnosc_karta": true,
-   "pobrano": "2026-12-12T22:31:22+00:00"
+   "pobrano": "2026-12-26T20:49:57+00:00"
   },
   {
    "id": "polregio:biala-podlaska",
